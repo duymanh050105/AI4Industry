@@ -1,0 +1,1161 @@
+[
+  {
+    "id": 51,
+    "question": "Vì sao phương pháp chủ/tớ chủ yếu dùng ở bus trường cấp thấp?",
+    "options": {
+      "A": "Vì trạm tớ có khả năng xử lý mạnh",
+      "B": "Vì trao đổi chủ yếu giữa thiết bị điều khiển và thiết bị trường, nên hạn chế về hiệu suất giữa trạm tớ và phụ thuộc trạm chủ ít ảnh hưởng",
+      "C": "Vì chủ/tớ không cần trạm chủ",
+      "D": "Vì chủ/tớ có tốc độ cao nhất"
+    },
+    "answer": "B",
+    "explanation": "Hai hạn chế của chủ/tớ ít ảnh hưởng khi trao đổi chủ yếu giữa chủ và tớ.",
+    "contexts": [
+      "Một nhược điểm của phương pháp kiểm soát tập trung chủ/tớ là hiệu suất trao đổi thông tin giữa các trạm tớ bị giảm do phải dữ liệu phải đi qua khâu trung gian là trạm chủ, dẫn đến giảm hiệu suất sử dụng đường truyền.",
+      "Một hạn chế nữa của phương pháp này là độ tin cậy của hệ thống truyền thông phụ thuộc hoàn toàn vào một trạm chủ duy nhất.",
+      "Chính vì hai lý do nêu trên, phương pháp chủ/tớ chỉ được dùng phổ biến trong các hệ thống bus cấp thấp, tức bus trường hay bus thiết bị, khi việc trao đổi thông tin hầu như chỉ diễn ra giữa trạm chủ là thiết bị điều khiển và các trạm tớ là thiết bị trường hoặc các module vào/ra phân tán."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "id": 52,
+    "question": "Fast Ethernet 100 Mbit/s, dây dài 100 m: bức điện ngắn nhất theo ràng buộc CSMA/CD là bao nhiêu?",
+    "options": {
+      "A": "10 bit",
+      "B": "64 bit",
+      "C": "100 bit",
+      "D": "1000 bit"
+    },
+    "answer": "C",
+    "explanation": "lv < 100.000.000n ⇒ n > 100 bit.",
+    "contexts": [
+      "Đây chính là điều kiện ràng buộc trong việc nâng cao tốc độ và tăng chiều dài dây dẫn. Ví dụ đối với một mạng Fast Ethernet (100Mbit/s) có chiều dài 100m thì một bức điện không thể ngắn hơn 100 bit."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "id": 53,
+    "question": "Vì sao CSMA/CD không thích hợp cho mạng cấp thấp thời gian thực?",
+    "options": {
+      "A": "Vì không phát hiện được xung đột",
+      "B": "Vì thời gian phản ứng bất định và hiệu suất thấp khi dữ liệu nhỏ",
+      "C": "Vì cần trạm chủ",
+      "D": "Vì chỉ dùng được cáp quang"
+    },
+    "answer": "B",
+    "explanation": "Quá trình chờ lặp lại, không xác định thời gian; dữ liệu nhỏ làm hiệu suất rất thấp.",
+    "contexts": [
+      "Nhược điểm của CSMA/CD là tính bất định của thời gian phản ứng. Các trạm đều bình đẳng như nhau nên quá trình chờ ở một trạm có thể lặp đi lặp lại, không xác định được tương đối chính xác thời gian. Hiệu suất sử dụng đường truyền vì thế cũng thấp. Rõ ràng, nếu như không kết hợp thêm với các kỹ thuật khác thì phương pháp này không thích hợp với các cấp thấp, đòi hỏi trao đổi dữ liệu định kỳ, thời gian thực.",
+      "Hệ quả của điều kiện ràng buộc này là hiệu suất truyền thông sẽ rất thấp nếu như dữ liệu cần trao đổi không lớn. Một lần nữa, ta thấy rằng phương pháp này không thích hợp lắm cho các hệ thống mạng cấp thấp."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "id": 54,
+    "question": "Vì sao trong bus, đứt đường dẫn làm ngừng cả hệ thống?",
+    "options": {
+      "A": "Vì mỗi trạm là bộ lặp",
+      "B": "Vì tất cả trạm dùng chung một đường dẫn duy nhất",
+      "C": "Vì trạm chủ bị mất",
+      "D": "Vì địa chỉ bị trùng"
+    },
+    "answer": "B",
+    "explanation": "Mọi trạm dùng chung đường dẫn.",
+    "contexts": [
+      "Trường hợp một trạm không làm việc (do hỏng hóc, do cắt nguồn,...) không ảnh hưởng tới phần mạng còn lại.",
+      "Trường hợp đường dẫn bị đứt, hoặc do ngắn mạch trong phần kết nối bus của một trạm bị hỏng đều dẫn đến ngừng hoạt động của cả hệ thống."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "id": 55,
+    "question": "Vì sao cáp quang thường dùng cấu trúc hình sao hoặc mạch vòng?",
+    "options": {
+      "A": "Vì cáp quang rẻ",
+      "B": "Vì cáp quang chỉ hỗ trợ liên kết điểm-điểm",
+      "C": "Vì cáp quang cần đồng tải nguồn",
+      "D": "Vì cáp quang chỉ truyền một chiều"
+    },
+    "answer": "B",
+    "explanation": "Cáp quang chỉ hỗ trợ liên kết điểm-điểm.",
+    "contexts": [
+      "Lưu ý rằng, cáp quang chỉ hỗ trợ phương pháp liên kết điểm-điểm, vì thế các cấu trúc mạng được sử dụng phổ biến là hình sao hoặc cấu trúc vòng (tích cực).",
+      "Cấu trúc đường thẳng, liên kết đa điểm gây khó khăn trong việc áp dụng các công nghệ truyền tín hiệu mới như sử dụng cáp quang."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "id": 56,
+    "question": "Mạng dùng hub có cấu trúc logic gì?",
+    "options": {
+      "A": "Hình sao",
+      "B": "Mạch vòng",
+      "C": "Bus",
+      "D": "Cây"
+    },
+    "answer": "C",
+    "explanation": "Hub chuyển thông tin tới mọi cổng nên logic là bus.",
+    "contexts": [
+      "Ví dụ, thông tin từ trạm 2 gửi cho một trạm bất kỳ cũng sẽ được chuyển tới tất cả các trạm khác. Vì vậy, tuy cấu trúc về mặt vật lý ở đây là hình sao, nhưng cấu trúc về mặt logic lại là dạng bus."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Reasoning",
+    "difficulty": "easy"
+  },
+  {
+    "id": 57,
+    "question": "Tăng tốc độ truyền làm giảm hiệu suất tối ưu Ethernet thì tính năng thời gian thực sẽ thế nào?",
+    "options": {
+      "A": "Chắc chắn xấu đi",
+      "B": "Không nhất thiết xấu đi; có thể cải thiện nhờ cơ chế lớp trên hợp lý",
+      "C": "Không đổi trong mọi trường hợp",
+      "D": "Trở thành tiền định"
+    },
+    "answer": "B",
+    "explanation": "Phải phân biệt hiệu suất và tính năng thời gian thực.",
+    "contexts": [
+      "Như vậy, việc tăng tốc độ hoặc khoảng cách truyền đều dẫn tới giảm giá trị hiệu suất tối ưu. Nhưng điều đó không có nghĩa là tăng tốc độ truyền sẽ ảnh hưởng xấu tới tính năng thời gian thực của hệ thống.",
+      "Mặc dù phương pháp truy nhập bus là ngẫu nhiên, tính năng thời gian thực có thể cải thiện rất nhiều nếu cơ chế giao tiếp của các lớp trên được thiết kế hợp lý."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "id": 58,
+    "question": "Theo BEB, xác suất hai trạm xung đột tới lần thứ 4 là bao nhiêu?",
+    "options": {
+      "A": "0,5",
+      "B": "0,125",
+      "C": "0,0625",
+      "D": "0,015625"
+    },
+    "answer": "D",
+    "explanation": "0,125/8 = 0,015625.",
+    "contexts": [
+      "Theo thuật toán BEB, xác suất hai trạm xung đột tới lần thứ 2 là 0,5, lần thứ 3 là 0,5/4 = 0,125, lần thứ 4 là 0,125/8 = 0,015625,..."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "id": 59,
+    "question": "Vì sao Ethernet cần TCP/IP để trao đổi tin cậy?",
+    "options": {
+      "A": "Ethernet không phát hiện được xung đột",
+      "B": "Các trạm Ethernet không xác nhận trạng thái bức điện nhận được",
+      "C": "Ethernet không có địa chỉ",
+      "D": "Ethernet chỉ truyền một chiều"
+    },
+    "answer": "B",
+    "explanation": "Cần cơ chế xác nhận, gửi lại, kiểm soát luồng.",
+    "contexts": [
+      "Mặc dù Ethernet có khả năng phát hiện lỗi xung đột và các lỗi khung, các trạm không hề có xác nhận về trạng thái các bức điện nhận được. Như vậy, việc trao đổi thông tin một cách tin cậy nhất thiết phải nhờ vào một giao thức thích hợp phía trên."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "id": 60,
+    "question": "Vì sao bit chẵn lẻ ít được dùng độc lập?",
+    "options": {
+      "A": "Tốn quá nhiều bit",
+      "B": "Không phát hiện được lỗi 2 bit, HD = 2",
+      "C": "Chỉ dùng cho cáp quang",
+      "D": "Không tương thích UART"
+    },
+    "answer": "B",
+    "explanation": "Khả năng phát hiện lỗi thấp.",
+    "contexts": [
+      "Nhưng chỉ cần hai bit trong một bức điện bị lỗi, thì bên nhận sẽ không phát hiện được nhờ bit chẵn lẻ.",
+      "Điều này nói lên khả năng phát hiện lỗi thấp, vì vậy bit chẵn lẻ ít khi được dùng độc lập mà thường phải kết hợp với các phương pháp khác."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Reasoning",
+    "difficulty": "easy"
+  },
+  {
+    "id": 61,
+    "question": "Vì sao FSK chỉ dùng cho hệ thống tốc độ thấp?",
+    "options": {
+      "A": "Không đồng bộ được",
+      "B": "Tần số tín hiệu tương đối cao, gây nhiễu và hạn chế tăng tốc độ",
+      "C": "Không triệt tiêu dòng một chiều",
+      "D": "Cần hai đường dây"
+    },
+    "answer": "B",
+    "explanation": "Tần số cao là nhược điểm của FSK.",
+    "contexts": [
+      "Một nhược điểm của FSK là tần số tín hiệu tương đối cao. Điều này một mặt dẫn đến khả năng gây nhiễu mạnh đối với bên ngoài và mặt khác hạn chế việc tăng tốc độ truyền. Thực tế, phương pháp này chỉ được sử dụng cho các hệ thống có tốc độ truyền tương đối thấp."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Reasoning",
+    "difficulty": "easy"
+  },
+  {
+    "id": 62,
+    "question": "Vì sao thêm/bớt trạm CAN không cần thay đổi ở trạm khác?",
+    "options": {
+      "A": "Vì CAN dùng trạm chủ cấu hình lại",
+      "B": "Vì trạm CAN không cần biết thông tin cấu hình như địa chỉ trạm",
+      "C": "Vì CAN chỉ có 8 trạm",
+      "D": "Vì CAN dùng Token Passing"
+    },
+    "answer": "B",
+    "explanation": "Giao tiếp hướng đối tượng dựa trên mã căn cước.",
+    "contexts": [
+      "trạm CAN không cần biết thông tin cấu hình hệ thống (ví dụ địa chỉ trạm), nên việc bổ sung hay bỏ đi một trạm trong mạng không đòi hỏi bất cứ một sự thay đổi nào về phần cứng hay phần mềm ở các trạm khác."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "id": 63,
+    "question": "DATA FRAME và REMOTE FRAME cùng mã căn cước va chạm thì khung nào thắng?",
+    "options": {
+      "A": "REMOTE FRAME",
+      "B": "DATA FRAME",
+      "C": "Cả hai bị hủy",
+      "D": "Khung gửi trước"
+    },
+    "answer": "B",
+    "explanation": "Khung mang dữ liệu được ưu tiên.",
+    "contexts": [
+      "Trong trường hợp xảy ra va chạm giữa một thông báo mang dữ liệu (DATA FRAME) và một thông báo yêu cầu gửi dữ liệu (REMOTE FRAME) với cùng mã căn cước, thông báo mang dữ liệu sẽ được ưu tiên."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Reasoning",
+    "difficulty": "easy"
+  },
+  {
+    "id": 64,
+    "question": "Vì sao FF H1 dùng độ rung thay vì chu kỳ bus để đánh giá thời gian thực?",
+    "options": {
+      "A": "Vì FF H1 không có giao tiếp tuần hoàn",
+      "B": "Vì giao tiếp tuần hoàn được phân tán theo lịch trình nên chu kỳ bus không có ý nghĩa",
+      "C": "Vì FF H1 dùng CSMA/CD",
+      "D": "Vì FF H1 không có LAS"
+    },
+    "answer": "B",
+    "explanation": "Theo lịch trình (schedule).",
+    "contexts": [
+      "Trong một số hệ bus, ví dụ Foundation Fieldbus H1, khái niệm chu kỳ bus không có ý nghĩa bởi các hoạt động giao tiếp tuần hoàn theo chu kỳ được phân tán và thực hiện theo một lịch trình thời gian (*schedule*). Khi đó, độ rung là một thông số quan trọng để đánh giá tính năng thời gian thực."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "id": 65,
+    "question": "Vì sao PROFIBUS-DP và PA bỏ qua lớp 7?",
+    "options": {
+      "A": "Để tăng số trạm",
+      "B": "Để tối ưu trao đổi dữ liệu quá trình giữa cấp điều khiển và cấp chấp hành",
+      "C": "Vì không cần địa chỉ",
+      "D": "Để dùng cáp quang"
+    },
+    "answer": "B",
+    "explanation": "Lý do hiệu suất và thời gian.",
+    "contexts": [
+      "Tuy nhiên, PROFIBUS-DP và -PA bỏ qua cả lớp 7 nhằm tối ưu hóa việc trao đổi dữ liệu quá trình giữa cấp điều khiển với cấp chấp hành. Một số chức năng còn thiếu được bổ sung qua lớp giao diện sử dụng nằm trên lớp 7."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "id": 66,
+    "question": "Dùng thiết bị 1/4 UL để tăng số trạm RS-485 lên 128 thì phải đánh đổi gì?",
+    "options": {
+      "A": "Tăng điện áp nguồn",
+      "B": "Giảm tốc độ truyền",
+      "C": "Bỏ trở đầu cuối",
+      "D": "Dùng cáp quang"
+    },
+    "answer": "B",
+    "explanation": "Trạm trở kháng lớn hoạt động chậm hơn.",
+    "contexts": [
+      "Gần đây cũng có những cố gắng giảm tải xuống còn 1/2UL hoặc 1/4UL, tức là tăng trở kháng đầu vào lên hai hoặc bốn lần, với mục đích tăng số trạm lên 64 hoặc 128. Tuy nhiên, tăng số trạm theo cách này sẽ gắn với việc",
+      "phải giảm tốc độ truyền thông, vì các trạm có trở kháng lớn sẽ hoạt động chậm hơn."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "id": 67,
+    "question": "Vì sao tổng số trạm có thể vượt giới hạn chuẩn khi dùng bộ lặp?",
+    "options": {
+      "A": "Bộ lặp tăng địa chỉ",
+      "B": "Mỗi đoạn mạng được cách ly về điện học",
+      "C": "Bộ lặp nén dữ liệu",
+      "D": "Bộ lặp đổi giao thức"
+    },
+    "answer": "B",
+    "explanation": "Giới hạn tải áp dụng cho từng đoạn.",
+    "contexts": [
+      "Mặc dù các đoạn mạng về mặt logic vẫn thuộc một mạng duy nhất, tức các trạm của chúng phải có địa chỉ riêng biệt, mỗi đoạn mạng được coi như cách ly về mặt điện học. Vì vậy, số lượng các trạm trong toàn mạng có thể lớn hơn chuẩn truyền dẫn qui định."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "id": 68,
+    "question": "Vì sao 100BASE-T4 dùng tín hiệu ba mức?",
+    "options": {
+      "A": "Để đồng tải nguồn",
+      "B": "Vì cáp hạng 3 giới hạn 25 MHz, cần truyền nhiều bit mỗi nhịp để đạt 100 Mbit/s",
+      "C": "Để dùng cáp đồng trục",
+      "D": "Để giảm số đôi dây xuống hai"
+    },
+    "answer": "B",
+    "explanation": "Ba đôi dây, ba mức: 4 bit mỗi nhịp.",
+    "contexts": [
+      "Loại 100BASE-T4 sử dụng bốn đôi dây xoắn UTP hạng 3. Dải tần của hạng cáp này bị giới hạn ở 25MHz, trong khi mã Manchester sử dụng trong Ethernet thông thường tạo tần số tín hiệu cao gấp đôi so với tần số nhịp, tốc độ truyền trên mỗi đôi dây lẽ ra chỉ là 12,5 Mbit/s.",
+      "Với ba đôi dây và ba mức tín hiệu, trong một nhịp có thể truyền được 4 bit, nâng tốc độ truyền tổng cộng lên 100 Mbit/s."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "id": 69,
+    "question": "Đường trục FF có 30 thiết bị thì đường nhánh dài tối đa bao nhiêu?",
+    "options": {
+      "A": "1 m",
+      "B": "12 m",
+      "C": "60 m",
+      "D": "120 m"
+    },
+    "answer": "A",
+    "explanation": "Từ 25 trạm trở lên chỉ 1 m.",
+    "contexts": [
+      "Trong cấu trúc đường trục/đường nhánh, đường nhánh (được gọi là *spur*) có thể có chiều dài từ 1-120 mét, tùy theo số lượng thiết bị tham gia. Ví dụ, với số trạm từ 1-12 thì chiều dài đường nhánh có thể là 120 mét,",
+      "nhưng với số trạm từ 25 trở lên đường nhánh chỉ được phép dài tối đa 1 mét."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "id": 70,
+    "question": "Chỉ cần truy nhập dữ liệu xuyên suốt giữa hai bus trường khác nhau thì giải pháp nào được sách khuyên dùng?",
+    "options": {
+      "A": "Bộ chuyển đổi trực tuyến on-wire",
+      "B": "Thiết bị trung gian như PLC hoặc PC đóng vai trò gateway",
+      "C": "Bộ lặp",
+      "D": "Hub"
+    },
+    "answer": "B",
+    "explanation": "Giải pháp đơn giản, thông dụng hơn.",
+    "contexts": [
+      "Nếu như mục đích của việc liên kết chỉ là khả năng truy nhập dữ liệu xuyên suốt mạng, thì không nhất thiết phải dùng những bộ chuyển đổi \"trực tuyến\" (*on-wire*). Một giải pháp đơn giản, thông dụng hơn nhiều là sử dụng một thiết bị trung gian có vai trò tương tự như một gateway, ví dụ một PLC hay một PC, như trong các cấu hình hệ thống phân cấp thường gặp trong thực tế."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "id": 71,
+    "question": "Những lý do nào khiến CSMA/CD không thích hợp cho mạng cấp thấp?",
+    "options": {
+      "A": "Thời gian phản ứng bất định",
+      "B": "Hiệu suất thấp khi dữ liệu nhỏ",
+      "C": "Không phát hiện được xung đột",
+      "D": "Ràng buộc chiều dài bức điện tối thiểu"
+    },
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "CSMA/CD vẫn phát hiện được xung đột.",
+    "contexts": [
+      "Nhược điểm của CSMA/CD là tính bất định của thời gian phản ứng. Các trạm đều bình đẳng như nhau nên quá trình chờ ở một trạm có thể lặp đi lặp lại, không xác định được tương đối chính xác thời gian. Hiệu suất sử dụng đường truyền vì thế cũng thấp. Rõ ràng, nếu như không kết hợp thêm với các kỹ thuật khác thì phương pháp này không thích hợp với các cấp thấp, đòi hỏi trao đổi dữ liệu định kỳ, thời gian thực.",
+      "Hệ quả của điều kiện ràng buộc này là hiệu suất truyền thông sẽ rất thấp nếu như dữ liệu cần trao đổi không lớn. Một lần nữa, ta thấy rằng phương pháp này không thích hợp lắm cho các hệ thống mạng cấp thấp."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "category": "Reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "id": 72,
+    "question": "Mã Manchester phù hợp cho FF và PROFIBUS-PA vì những lý do nào?",
+    "options": {
+      "A": "Triệt tiêu dòng một chiều",
+      "B": "Cho phép đồng tải nguồn",
+      "C": "Tần số rất thấp",
+      "D": "Bền vững với nhiễu"
+    },
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Manchester có tần số tương đối cao.",
+    "contexts": [
+      "Sử dụng tín hiệu lưỡng cực, dòng một chiều sẽ bị triệt tiêu. Do đó phương pháp này thích hợp với các ứng dụng đòi hỏi khả năng đồng tải nguồn.",
+      "Một trạm phát cũng có thể lợi dụng đặc tính triệt tiêu dòng một chiều của phương pháp mã hóa bit này để cung cấp nguồn nuôi cho các thiết bị khác trên cùng đường truyền."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "category": "Reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "id": 73,
+    "question": "Bộ chuyển mạch cải thiện Ethernet theo những cách nào?",
+    "options": {
+      "A": "Phân vùng xung đột",
+      "B": "Hạn chế xung đột",
+      "C": "Nâng băng thông tổng thể",
+      "D": "Loại bỏ nhu cầu TCP/IP"
+    },
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Vẫn cần giao thức lớp trên để tin cậy.",
+    "contexts": [
+      "Mục đích của việc sử dụng các bộ chuyển mạch là để phân vùng xung đột và vì thế hạn chế xung đột.",
+      "Với kỹ thuật chuyển mạch hiện đại, không những băng thông tổng thể của hệ thống được nâng cao, mà tính năng thời gian thực cũng được cải thiện đáng kể."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "category": "Reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "id": 74,
+    "question": "Những yếu tố nào nên xét khi chọn giải pháp mạng ở Việt Nam?",
+    "options": {
+      "A": "Giá thành tổng thể gồm thiết kế, lắp đặt, bảo trì",
+      "B": "Hiện trạng thị trường",
+      "C": "Kinh nghiệm sẵn có",
+      "D": "Chỉ giá phần cứng"
+    },
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Không nên chỉ tập trung vào giá phần cứng.",
+    "contexts": [
+      "Kinh nghiệm thực tế cho thấy, người sử dụng thường hay coi nhẹ việc hạch toán giá thành tổng thể trong khi quá tập trung vào các đặc tính kỹ thuật và giá cả trang thiết bị phần cứng.",
+      "Trong hoàn cảnh Việt nam, việc mua sắm các thiết bị, công cụ phần mềm cũng như các dịch vụ hỗ trợ có nhiều hạn chế, vì vậy yếu tố hiện trạng thị trường, kiến thức và kinh nghiệm sẵn có ảnh hưởng lớn tới một quyết định."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "category": "Reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "id": 75,
+    "question": "Những lý do nào giải thích việc ghép DP và PA dễ dàng?",
+    "options": {
+      "A": "PA giống DP từ lớp FDL trở lên",
+      "B": "Thiết bị PA được coi như DP-Slave",
+      "C": "PA dùng RS-485 giống DP",
+      "D": "Có bộ DP/PA-Link, DP/PA-Coupler"
+    },
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "PA dùng MBP, không phải RS-485.",
+    "contexts": [
+      "Xét theo mô hình qui chiếu OSI, PROFIBUS-PA giống hoàn toàn PROFIBUS-DP từ lớp liên kết dữ liệu (FDL) trở lên. Vì vậy việc ghép nối giữa hai hệ thống có thể thực hiện đơn giản qua các bộ chuyển đổi (DP/PA-Link hoặc DP/PA-Coupler), như được minh họa trên *Hình 4.9*. Mỗi thiết bị trường PA cũng được coi như một DP-Slave."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "category": "Reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "id": 76,
+    "question": "Bus trường thay truyền tương tự nâng độ chính xác nhờ những yếu tố nào?",
+    "options": {
+      "A": "Truyền số khó bị sai lệch hơn",
+      "B": "Thiết bị tự phát hiện và chẩn đoán lỗi",
+      "C": "Bỏ qua nhiều lần chuyển đổi A/D, D/A",
+      "D": "Tăng điện áp tín hiệu"
+    },
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Sách không nêu tăng điện áp.",
+    "contexts": [
+      "Khi dùng phương pháp truyền tín hiệu tương tự cổ điển, tác động của nhiễu dễ làm thay đổi nội dung thông tin mà các thiết bị không có cách nào nhận biết. Nhờ kỹ thuật truyền thông số, không những thông tin truyền đi khó bị sai lệch hơn, mà các thiết bị nối mạng còn có thêm khả năng tự phát hiện lỗi và chẩn đoán lỗi nếu có. Hơn thế nữa, việc bỏ qua nhiều lần chuyển đổi qua lại tương tự-số và số-tương tự nâng cao độ chính xác của thông tin."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "category": "Reasoning",
+    "difficulty": "easy"
+  },
+  {
+    "id": 77,
+    "question": "Vì sao AS-i đặt yêu cầu giá thấp và đồng tải nguồn?",
+    "options": {
+      "A": "Hơn 80% cảm biến/chấp hành làm việc với biến logic",
+      "B": "Mục đích duy nhất là nối cảm biến, chấp hành số với cấp điều khiển",
+      "C": "Cần truyền video",
+      "D": "Dữ liệu và nguồn đi trên cùng cáp hai dây"
+    },
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "AS-i không truyền video.",
+    "contexts": [
+      "Từ một thực tế là hơn 80% cảm biến và cơ cấu chấp hành trong một hệ thống máy móc làm việc với các biến logic, cho nên việc nối mạng chúng trước phải đáp ứng được yêu cầu về giá thành thấp cũng như lắp đặt, vận hành và bảo dưỡng đơn giản.",
+      "Khả năng đồng tải nguồn, tức dữ liệu và dòng nuôi cho toàn bộ các cảm biến và một phần lớn các cơ cấu chấp hành phải được truyền tải trên cùng một cáp hai dây."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "category": "Reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "id": 78,
+    "question": "Những phát biểu đúng về phân xử truy nhập bus CAN khi bit 0 là mức trội?",
+    "options": {
+      "A": "Mã căn cước nhỏ nhất thắng",
+      "B": "Trạm thấy mức bus khác bit mình gửi phải dừng",
+      "C": "Thông tin của trạm thắng không bị mất",
+      "D": "Mã căn cước lớn nhất thắng"
+    },
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Mã càng bé ưu tiên càng cao.",
+    "contexts": [
+      "Trong trường hợp thực hiện bit giá trị 0 ứng với mức trội và bit giá trị 1 ứng với mức lặn, bit 0 sẽ lấn át. Vì vậy, một thông báo có mã căn cước nhỏ nhất sẽ được tiếp tục phát."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "category": "Reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "id": 79,
+    "question": "Những hạn chế nào của phương pháp chủ/tớ?",
+    "options": {
+      "A": "Trao đổi giữa trạm tớ phải qua trạm chủ",
+      "B": "Phụ thuộc một trạm chủ duy nhất",
+      "C": "Chu kỳ bus không tính trước được",
+      "D": "Thời gian đáp ứng giữa hai trạm tớ có thể hơn một chu kỳ bus"
+    },
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Chu kỳ bus tính trước được tương đối chắc chắn.",
+    "contexts": [
+      "Một nhược điểm của phương pháp kiểm soát tập trung chủ/tớ là hiệu suất trao đổi thông tin giữa các trạm tớ bị giảm do phải dữ liệu phải đi qua khâu trung gian là trạm chủ, dẫn đến giảm hiệu suất sử dụng đường truyền.",
+      "Một hạn chế nữa của phương pháp này là độ tin cậy của hệ thống truyền thông phụ thuộc hoàn toàn vào một trạm chủ duy nhất.",
+      "Chính vì hai lý do nêu trên, phương pháp chủ/tớ chỉ được dùng phổ biến trong các hệ thống bus cấp thấp, tức bus trường hay bus thiết bị, khi việc trao đổi thông tin hầu như chỉ diễn ra giữa trạm chủ là thiết bị điều khiển và các trạm tớ là thiết bị trường hoặc các module vào/ra phân tán."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "category": "Reasoning",
+    "difficulty": "medium"
+  },
+  {
+    "id": 80,
+    "question": "Điều kiện để CSMA/CA hoạt động đúng gồm những gì?",
+    "options": {
+      "A": "Thời gian bit lớn hơn hai lần thời gian lan truyền",
+      "B": "Trạm nhận phản hồi bit vừa gửi trước khi gửi bit tiếp",
+      "C": "Bức điện dài tối thiểu 64 byte",
+      "D": "Ở 1 Mbit/s dây dẫn ngắn hơn 100 m"
+    },
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Điều kiện CSMA/CA không liên quan chiều dài bức điện tối thiểu.",
+    "contexts": [
+      "Điều kiện để thực hiện theo cơ chế trên là mỗi trạm đều phải nhận được tín hiệu phản hồi tương ứng với bit vừa gửi, trước khi gửi một bit tiếp theo, như vậy mới có khả năng dừng lại kịp thời khi xảy ra xung đột cũng như để bit tiếp theo không bị ảnh hưởng.",
+      "Ví dụ, với tốc độ truyền là 1Mbit/s thì chiều dài dây dẫn phải nhỏ hơn 100m."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "category": "Reasoning",
+    "difficulty": "hard"
+  },
+  {
+    "id": 81,
+    "question": "Chu kỳ bus tối thiểu của EtherCAT là bao nhiêu?",
+    "options": {
+      "A": "31,25 µs",
+      "B": "100 µs",
+      "C": "1 ms",
+      "D": "Tài liệu không cung cấp đủ thông tin để trả lời"
+    },
+    "answer": "D",
+    "explanation": "Không có đủ thông tin trong tài liệu. Tài liệu không đề cập EtherCAT.",
+    "contexts": [],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Unanswerable",
+    "difficulty": "medium"
+  },
+  {
+    "id": 82,
+    "question": "CAN FD cho phép tối đa bao nhiêu byte dữ liệu trong một khung?",
+    "options": {
+      "A": "8 byte",
+      "B": "32 byte",
+      "C": "64 byte",
+      "D": "Tài liệu không cung cấp đủ thông tin để trả lời"
+    },
+    "answer": "D",
+    "explanation": "Không có đủ thông tin trong tài liệu. Tài liệu không đề cập CAN FD.",
+    "contexts": [],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Unanswerable",
+    "difficulty": "medium"
+  },
+  {
+    "id": 83,
+    "question": "IO-Link có tốc độ truyền COM3 là bao nhiêu?",
+    "options": {
+      "A": "4,8 kbit/s",
+      "B": "38,4 kbit/s",
+      "C": "230,4 kbit/s",
+      "D": "Tài liệu không cung cấp đủ thông tin để trả lời"
+    },
+    "answer": "D",
+    "explanation": "Không có đủ thông tin trong tài liệu. Tài liệu không đề cập IO-Link.",
+    "contexts": [],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Unanswerable",
+    "difficulty": "medium"
+  },
+  {
+    "id": 84,
+    "question": "WirelessHART hoạt động ở băng tần nào?",
+    "options": {
+      "A": "868 MHz",
+      "B": "2,4 GHz",
+      "C": "5 GHz",
+      "D": "Tài liệu không cung cấp đủ thông tin để trả lời"
+    },
+    "answer": "D",
+    "explanation": "Không có đủ thông tin trong tài liệu. Tài liệu không đề cập WirelessHART.",
+    "contexts": [],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Unanswerable",
+    "difficulty": "medium"
+  },
+  {
+    "id": 85,
+    "question": "OPC UA dùng mô hình bảo mật nào?",
+    "options": {
+      "A": "Kerberos",
+      "B": "X.509 certificate",
+      "C": "Không có bảo mật",
+      "D": "Tài liệu không cung cấp đủ thông tin để trả lời"
+    },
+    "answer": "D",
+    "explanation": "Không có đủ thông tin trong tài liệu. Tài liệu chỉ trình bày OPC cổ điển, không có OPC UA.",
+    "contexts": [],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Unanswerable",
+    "difficulty": "medium"
+  },
+  {
+    "id": 86,
+    "question": "TSN (Time-Sensitive Networking) được chuẩn hóa trong nhóm chuẩn nào?",
+    "options": {
+      "A": "IEEE 802.1",
+      "B": "IEEE 802.3u",
+      "C": "IEC 61131-5",
+      "D": "Tài liệu không cung cấp đủ thông tin để trả lời"
+    },
+    "answer": "D",
+    "explanation": "Không có đủ thông tin trong tài liệu. Tài liệu không đề cập TSN.",
+    "contexts": [],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Unanswerable",
+    "difficulty": "medium"
+  },
+  {
+    "id": 87,
+    "question": "Modbus TCP sử dụng cổng TCP mặc định nào?",
+    "options": {
+      "A": "80",
+      "B": "502",
+      "C": "4840",
+      "D": "Tài liệu không cung cấp đủ thông tin để trả lời"
+    },
+    "answer": "D",
+    "explanation": "Không có đủ thông tin trong tài liệu. Tài liệu không mô tả Modbus TCP.",
+    "contexts": [],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Unanswerable",
+    "difficulty": "medium"
+  },
+  {
+    "id": 88,
+    "question": "PROFINET IRT đạt chu kỳ tối thiểu bao nhiêu?",
+    "options": {
+      "A": "31,25 µs",
+      "B": "1 ms",
+      "C": "10 ms",
+      "D": "Tài liệu không cung cấp đủ thông tin để trả lời"
+    },
+    "answer": "D",
+    "explanation": "Không có đủ thông tin trong tài liệu. Tài liệu không mô tả PROFINET IRT.",
+    "contexts": [],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Unanswerable",
+    "difficulty": "medium"
+  },
+  {
+    "id": 89,
+    "question": "ETHERNET POWERLINK dùng phương pháp truy nhập nào?",
+    "options": {
+      "A": "CSMA/CD",
+      "B": "Slot Communication Network Management",
+      "C": "Token Passing",
+      "D": "Tài liệu không cung cấp đủ thông tin để trả lời"
+    },
+    "answer": "D",
+    "explanation": "Không có đủ thông tin trong tài liệu. Tài liệu không đề cập POWERLINK.",
+    "contexts": [],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Unanswerable",
+    "difficulty": "medium"
+  },
+  {
+    "id": 90,
+    "question": "CC-Link IE Field có tốc độ truyền bao nhiêu?",
+    "options": {
+      "A": "100 Mbit/s",
+      "B": "1 Gbit/s",
+      "C": "10 Gbit/s",
+      "D": "Tài liệu không cung cấp đủ thông tin để trả lời"
+    },
+    "answer": "D",
+    "explanation": "Không có đủ thông tin trong tài liệu. Tài liệu không đề cập CC-Link.",
+    "contexts": [],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Unanswerable",
+    "difficulty": "medium"
+  },
+  {
+    "id": 91,
+    "question": "BACnet được dùng chủ yếu trong lĩnh vực nào theo sách?",
+    "options": {
+      "A": "Tự động hóa tòa nhà",
+      "B": "Ô tô",
+      "C": "Năng lượng",
+      "D": "Tài liệu không cung cấp đủ thông tin để trả lời"
+    },
+    "answer": "D",
+    "explanation": "Không có đủ thông tin trong tài liệu. Tài liệu không đề cập BACnet.",
+    "contexts": [],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Unanswerable",
+    "difficulty": "medium"
+  },
+  {
+    "id": 92,
+    "question": "KNX dùng môi trường truyền nào?",
+    "options": {
+      "A": "Đôi dây xoắn",
+      "B": "Cáp đồng trục",
+      "C": "Cáp quang",
+      "D": "Tài liệu không cung cấp đủ thông tin để trả lời"
+    },
+    "answer": "D",
+    "explanation": "Không có đủ thông tin trong tài liệu. Tài liệu không đề cập KNX.",
+    "contexts": [],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Unanswerable",
+    "difficulty": "medium"
+  },
+  {
+    "id": 93,
+    "question": "MQTT dùng mô hình giao tiếp nào?",
+    "options": {
+      "A": "Chủ/tớ",
+      "B": "Publish/Subscribe qua broker",
+      "C": "Token Passing",
+      "D": "Tài liệu không cung cấp đủ thông tin để trả lời"
+    },
+    "answer": "D",
+    "explanation": "Không có đủ thông tin trong tài liệu. Tài liệu không đề cập MQTT.",
+    "contexts": [],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Unanswerable",
+    "difficulty": "medium"
+  },
+  {
+    "id": 94,
+    "question": "Chuẩn PoE cấp tối đa bao nhiêu watt mỗi cổng?",
+    "options": {
+      "A": "15,4 W",
+      "B": "30 W",
+      "C": "90 W",
+      "D": "Tài liệu không cung cấp đủ thông tin để trả lời"
+    },
+    "answer": "D",
+    "explanation": "Không có đủ thông tin trong tài liệu. Tài liệu không đề cập PoE.",
+    "contexts": [],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Unanswerable",
+    "difficulty": "medium"
+  },
+  {
+    "id": 95,
+    "question": "VLAN tag theo IEEE 802.1Q dài bao nhiêu byte?",
+    "options": {
+      "A": "2 byte",
+      "B": "4 byte",
+      "C": "8 byte",
+      "D": "Tài liệu không cung cấp đủ thông tin để trả lời"
+    },
+    "answer": "D",
+    "explanation": "Không có đủ thông tin trong tài liệu. Tài liệu không đề cập VLAN.",
+    "contexts": [],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Unanswerable",
+    "difficulty": "medium"
+  },
+  {
+    "id": 96,
+    "question": "Địa chỉ IPv6 dài bao nhiêu bit?",
+    "options": {
+      "A": "32",
+      "B": "64",
+      "C": "128",
+      "D": "Tài liệu không cung cấp đủ thông tin để trả lời"
+    },
+    "answer": "D",
+    "explanation": "Không có đủ thông tin trong tài liệu. Tài liệu không đề cập IPv6.",
+    "contexts": [],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Unanswerable",
+    "difficulty": "medium"
+  },
+  {
+    "id": 97,
+    "question": "Mã ISBN của cuốn sách là gì?",
+    "options": {
+      "A": "978-604-...",
+      "B": "978-0-...",
+      "C": "Sách không có ISBN",
+      "D": "Tài liệu không cung cấp đủ thông tin để trả lời"
+    },
+    "answer": "D",
+    "explanation": "Không có đủ thông tin trong tài liệu. Tài liệu không ghi ISBN.",
+    "contexts": [],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Unanswerable",
+    "difficulty": "medium"
+  },
+  {
+    "id": 98,
+    "question": "Tác giả Hoàng Minh Sơn sinh năm nào?",
+    "options": {
+      "A": "1965",
+      "B": "1970",
+      "C": "1975",
+      "D": "Tài liệu không cung cấp đủ thông tin để trả lời"
+    },
+    "answer": "D",
+    "explanation": "Không có đủ thông tin trong tài liệu. Tài liệu không ghi năm sinh tác giả.",
+    "contexts": [],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Unanswerable",
+    "difficulty": "medium"
+  },
+  {
+    "id": 99,
+    "question": "Zigbee có phạm vi truyền tiêu biểu bao nhiêu?",
+    "options": {
+      "A": "10-100 m",
+      "B": "1 km",
+      "C": "10 km",
+      "D": "Tài liệu không cung cấp đủ thông tin để trả lời"
+    },
+    "answer": "D",
+    "explanation": "Không có đủ thông tin trong tài liệu. Tài liệu không đề cập Zigbee.",
+    "contexts": [],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Unanswerable",
+    "difficulty": "medium"
+  },
+  {
+    "id": 100,
+    "question": "LoRaWAN có thể truyền xa tối đa bao nhiêu km ở nông thôn?",
+    "options": {
+      "A": "2 km",
+      "B": "15 km",
+      "C": "100 km",
+      "D": "Tài liệu không cung cấp đủ thông tin để trả lời"
+    },
+    "answer": "D",
+    "explanation": "Không có đủ thông tin trong tài liệu. Tài liệu không đề cập LoRaWAN.",
+    "contexts": [],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "category": "Unanswerable",
+    "difficulty": "medium"
+  },
+  {
+    "id": 101,
+    "question": "Những giao thức nào sau đây được sách dùng để thay thế mạng 5G trong nhà máy?",
+    "options": {
+      "A": "Wi-Fi 6",
+      "B": "Bluetooth LE",
+      "C": "Zigbee",
+      "D": "LoRaWAN",
+      "E": "Tài liệu không cung cấp đủ thông tin để trả lời"
+    },
+    "answer": [
+      "E"
+    ],
+    "explanation": "Không có đủ thông tin trong tài liệu. Tài liệu không đề cập 5G hay các công nghệ này.",
+    "contexts": [],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "category": "Unanswerable",
+    "difficulty": "hard"
+  },
+  {
+    "id": 102,
+    "question": "Những tính năng nào là ưu điểm của EtherCAT so với PROFINET theo sách?",
+    "options": {
+      "A": "Xử lý on-the-fly",
+      "B": "Đồng bộ đồng hồ phân tán",
+      "C": "Cấu trúc đường thẳng",
+      "D": "Tài liệu không cung cấp đủ thông tin để trả lời"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": "Không có đủ thông tin trong tài liệu. Tài liệu không đề cập EtherCAT hay PROFINET chi tiết.",
+    "contexts": [],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "category": "Unanswerable",
+    "difficulty": "hard"
+  },
+  {
+    "id": 103,
+    "question": "Những phiên bản HART 7 bổ sung tính năng nào?",
+    "options": {
+      "A": "Truyền thông không dây",
+      "B": "Burst mode nâng cao",
+      "C": "Đánh dấu thời gian",
+      "D": "Tài liệu không cung cấp đủ thông tin để trả lời"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": "Không có đủ thông tin trong tài liệu. Tài liệu không mô tả HART 7.",
+    "contexts": [],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "category": "Unanswerable",
+    "difficulty": "hard"
+  },
+  {
+    "id": 104,
+    "question": "Những lớp bảo mật nào OPC UA hỗ trợ?",
+    "options": {
+      "A": "Mã hóa",
+      "B": "Chữ ký số",
+      "C": "Xác thực người dùng",
+      "D": "Tài liệu không cung cấp đủ thông tin để trả lời"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": "Không có đủ thông tin trong tài liệu. Tài liệu không đề cập OPC UA.",
+    "contexts": [],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "category": "Unanswerable",
+    "difficulty": "hard"
+  },
+  {
+    "id": 105,
+    "question": "Những cơ chế nào của TSN đảm bảo độ trễ xác định?",
+    "options": {
+      "A": "Time-aware shaper",
+      "B": "Frame preemption",
+      "C": "Đồng bộ thời gian 802.1AS",
+      "D": "Tài liệu không cung cấp đủ thông tin để trả lời"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": "Không có đủ thông tin trong tài liệu. Tài liệu không đề cập TSN.",
+    "contexts": [],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "category": "Unanswerable",
+    "difficulty": "hard"
+  },
+  {
+    "id": 106,
+    "question": "Giá thành tham khảo của những thiết bị nào được sách liệt kê?",
+    "options": {
+      "A": "Card CP 5611",
+      "B": "Bộ DP/PA-Coupler",
+      "C": "Switch công nghiệp",
+      "D": "Tài liệu không cung cấp đủ thông tin để trả lời"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": "Không có đủ thông tin trong tài liệu. Sách không nêu giá cụ thể của các thiết bị.",
+    "contexts": [],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "category": "Unanswerable",
+    "difficulty": "hard"
+  },
+  {
+    "id": 107,
+    "question": "Những lệnh MQTT nào dùng để đăng ký chủ đề?",
+    "options": {
+      "A": "SUBSCRIBE",
+      "B": "PUBLISH",
+      "C": "CONNECT",
+      "D": "Tài liệu không cung cấp đủ thông tin để trả lời"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": "Không có đủ thông tin trong tài liệu. Tài liệu không đề cập MQTT.",
+    "contexts": [],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "category": "Unanswerable",
+    "difficulty": "hard"
+  },
+  {
+    "id": 108,
+    "question": "Những tham số cấu hình IO-Link Master nào được sách mô tả?",
+    "options": {
+      "A": "Port mode",
+      "B": "Cycle time",
+      "C": "Validation",
+      "D": "Tài liệu không cung cấp đủ thông tin để trả lời"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": "Không có đủ thông tin trong tài liệu. Tài liệu không đề cập IO-Link.",
+    "contexts": [],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "category": "Unanswerable",
+    "difficulty": "hard"
+  },
+  {
+    "id": 109,
+    "question": "Những công nghệ nào sách đánh giá là phù hợp cho IIoT/Industry 4.0?",
+    "options": {
+      "A": "MQTT",
+      "B": "OPC UA",
+      "C": "TSN",
+      "D": "Tài liệu không cung cấp đủ thông tin để trả lời"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": "Không có đủ thông tin trong tài liệu. Tài liệu không bàn về IIoT/Industry 4.0.",
+    "contexts": [],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "category": "Unanswerable",
+    "difficulty": "hard"
+  },
+  {
+    "id": 110,
+    "question": "Những đặc tính nào của CAN FD được sách so sánh với CAN cổ điển?",
+    "options": {
+      "A": "Tốc độ pha dữ liệu cao hơn",
+      "B": "Dữ liệu tới 64 byte",
+      "C": "CRC dài hơn",
+      "D": "Tài liệu không cung cấp đủ thông tin để trả lời"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": "Không có đủ thông tin trong tài liệu. Tài liệu không đề cập CAN FD.",
+    "contexts": [],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "category": "Unanswerable",
+    "difficulty": "hard"
+  }
+]

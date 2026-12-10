@@ -1,0 +1,1023 @@
+[
+  {
+    "id": 1,
+    "question": "Kỹ thuật truyền dẫn MBP có tốc độ truyền là bao nhiêu?",
+    "options": {
+      "A": "9,6 kbit/s",
+      "B": "31,25 kbit/s",
+      "C": "167 kbit/s",
+      "D": "1 Mbit/s"
+    },
+    "answer": "B",
+    "explanation": "MBP dùng mã Manchester, truyền đồng bộ, 31,25 kbit/s.",
+    "contexts": [
+      "Như cái tên của nó đã thể hiện, MBP sử dụng mã Manchester, cho phép đồng tải nguồn trên đường bus, chế độ truyền đồng bộ và tốc độ truyền 31,25kbit/s."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "difficulty": "easy"
+  },
+  {
+    "id": 2,
+    "question": "Một đoạn RS-485 không dùng bộ lặp ghép nối được tối đa bao nhiêu trạm (theo tải đơn vị chuẩn)?",
+    "options": {
+      "A": "10",
+      "B": "32",
+      "C": "64",
+      "D": "127"
+    },
+    "answer": "B",
+    "explanation": "RS-485 cho phép 32 tải đơn vị.",
+    "contexts": [
+      "Cụ thể, 32 trạm có thể tham gia ghép nối, được định địa chỉ và giao tiếp đồng thời trong một đoạn RS-485 mà không cần bộ lặp."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "difficulty": "easy"
+  },
+  {
+    "id": 3,
+    "question": "PROFIBUS được phát triển tại Đức từ năm nào?",
+    "options": {
+      "A": "1983",
+      "B": "1987",
+      "C": "1993",
+      "D": "1996"
+    },
+    "answer": "B",
+    "explanation": "PROFIBUS phát triển từ 1987 do 21 công ty và cơ quan nghiên cứu.",
+    "contexts": [
+      "là một hệ thống bus trường được phát triển tại Đức từ năm 1987, do 21 công ty và cơ quan nghiên cứu hợp tác."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "difficulty": "easy"
+  },
+  {
+    "id": 4,
+    "question": "Tốc độ truyền tối đa của CAN ở khoảng cách 40 m là bao nhiêu?",
+    "options": {
+      "A": "50 kbit/s",
+      "B": "500 kbit/s",
+      "C": "1 Mbit/s",
+      "D": "10 Mbit/s"
+    },
+    "answer": "C",
+    "explanation": "1 Mbit/s ở 40 m, 50 kbit/s ở 1000 m.",
+    "contexts": [
+      "Do có sự ràng buộc giữa tốc độ truyền và chiều dài dây dẫn trong phương pháp truy nhập bus CSMA/CA, tốc độ truyền tối đa là 1Mbit/s ở khoảng cách 40m và 50kbit/s ở khoảng cách 1000m."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "difficulty": "easy"
+  },
+  {
+    "id": 5,
+    "question": "Một mạng DeviceNet ghép nối tối đa bao nhiêu trạm?",
+    "options": {
+      "A": "32",
+      "B": "64",
+      "C": "126",
+      "D": "256"
+    },
+    "answer": "B",
+    "explanation": "Tối đa 64 trạm, MAC-ID 0-63.",
+    "contexts": [
+      "Một mạng DeviceNet cho phép ghép nối tối đa 64 trạm. Khác với CAN, mỗi thành viên trong một mạng DeviceNet được đặt một địa chỉ trong khoảng từ 0-63, được gọi là MAC-ID (*Medium Access Control Identifier*)."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "difficulty": "easy"
+  },
+  {
+    "id": 6,
+    "question": "Thời gian bit của mạng AS-i là bao nhiêu?",
+    "options": {
+      "A": "1 µs",
+      "B": "6 µs",
+      "C": "32 µs",
+      "D": "100 ns"
+    },
+    "answer": "B",
+    "explanation": "167 kbit/s tương đương 6 µs.",
+    "contexts": [
+      "Tốc độ truyền được qui định là 167 kbit/s, tương đương với thời gian bit là 6 µs."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "difficulty": "easy"
+  },
+  {
+    "id": 7,
+    "question": "Trong Modbus, địa chỉ 0 trong khung thông báo dùng để làm gì?",
+    "options": {
+      "A": "Địa chỉ trạm chủ",
+      "B": "Gửi đồng loạt tới tất cả trạm tớ",
+      "C": "Địa chỉ không hợp lệ",
+      "D": "Dành cho Modbus Plus"
+    },
+    "answer": "B",
+    "explanation": "Địa chỉ 0 dành cho thông báo gửi đồng loạt.",
+    "contexts": [
+      "Các giá trị địa chỉ hợp lệ nằm trong khoảng 0-247, trong đó địa chỉ 0 dành riêng cho các thông báo gửi đồng loạt tới tất cả các trạm tớ."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "difficulty": "easy"
+  },
+  {
+    "id": 8,
+    "question": "Tổng số trạm của một hệ thống INTERBUS được hạn chế ở bao nhiêu?",
+    "options": {
+      "A": "64",
+      "B": "127",
+      "C": "240",
+      "D": "256"
+    },
+    "answer": "D",
+    "explanation": "Chiều dài tới 13 km, tổng số trạm hạn chế ở 256.",
+    "contexts": [
+      "Mỗi thiết bị đóng vai trò như một bộ lặp trên mạch vòng, giúp cho chiều dài tổng cộng của một hệ thống INTERBUS có thể lên tới 13 km. Để còn có thể bao quát và vận hành dễ dàng, tổng số trạm được hạn chế ở con số 256."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "difficulty": "easy"
+  },
+  {
+    "id": 9,
+    "question": "Chuẩn IEEE 802.3 quy định chiều dài khung MAC tối thiểu là bao nhiêu?",
+    "options": {
+      "A": "32 byte",
+      "B": "46 byte",
+      "C": "64 byte",
+      "D": "1500 byte"
+    },
+    "answer": "C",
+    "explanation": "64 byte (51,2 µs), không kể phần mở đầu và SFD.",
+    "contexts": [
+      "Xét tới cả thời gian trễ qua bốn bộ lặp, chuẩn 802.3 qui định chiều dài khung tối thiểu là 64 byte (51,2µs), không kể phần mở đầu và byte SFD."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "difficulty": "medium"
+  },
+  {
+    "id": 10,
+    "question": "Fieldbus Foundation được thành lập vào thời điểm nào?",
+    "options": {
+      "A": "Năm 1987",
+      "B": "Năm 1993",
+      "C": "Cuối năm 1994",
+      "D": "Năm 1999"
+    },
+    "answer": "C",
+    "explanation": "Cuối năm 1994, từ các thành phần Bắc Mỹ của ISP và WorldFIP.",
+    "contexts": [
+      "Cuối năm 1994, các thành phần đại diện phía Bắc Mỹ trong hai tổ chức này đi tới thống nhất thành lập hiệp hội mang tên Fieldbus Foundation (FF) nhằm chấm dứt sự phân nhánh trong việc xây dựng chuẩn."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "difficulty": "medium"
+  },
+  {
+    "id": 11,
+    "question": "Trong RS-232, dải điện áp nào ứng với logic 1?",
+    "options": {
+      "A": "3 V đến 15 V",
+      "B": "-3 V đến 3 V",
+      "C": "-15 V đến -3 V",
+      "D": "0 V đến 5 V"
+    },
+    "answer": "C",
+    "explanation": "-15 V đến -3 V là logic 1; 3 V đến 15 V là logic 0.",
+    "contexts": [
+      "Khoảng từ 3V đến 15V ứng với giá trị logic 0, khoảng từ -15V đến -3V ứng với giá trị logic 1, như biểu diễn trên *Hình 2.35*.",
+      "Chính vì từ -3V tới 3V là phạm vi không được định nghĩa"
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "difficulty": "easy"
+  },
+  {
+    "id": 12,
+    "question": "Trong PROFIBUS, địa chỉ nào dành cho bức điện gửi đồng loạt?",
+    "options": {
+      "A": "0",
+      "B": "126",
+      "C": "127",
+      "D": "255"
+    },
+    "answer": "C",
+    "explanation": "Địa chỉ 127, nên trạm chỉ nhận địa chỉ 0-126.",
+    "contexts": [
+      "Để thực hiện theo các chế độ này, không cần phải gửi các bức điện tới từng địa chỉ mà chỉ cần gửi một bức điện duy nhất mang địa chỉ đặt trước là 127. Chính vì vậy, các trạm chỉ có thể nhận địa chỉ từ 0-126."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "difficulty": "easy"
+  },
+  {
+    "id": 13,
+    "question": "Mỗi byte bức điện PROFIBUS khi xuống lớp vật lý thành ký tự UART dài bao nhiêu bit?",
+    "options": {
+      "A": "8",
+      "B": "9",
+      "C": "10",
+      "D": "11"
+    },
+    "answer": "D",
+    "explanation": "11 bit: start, 8 bit dữ liệu, parity chẵn, stop.",
+    "contexts": [
+      "Cụ thể, mỗi byte trong bức điện từ lớp 2 khi chuyển xuống lớp vật lý được xây dựng thành một ký tự UART dài 11 bit, trong đó một bit khởi đầu (*Start bit*), một bit chẵn lẻ (parity chẵn) và một bit kết thúc (*Stop bit*)."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "difficulty": "easy"
+  },
+  {
+    "id": 14,
+    "question": "Mã CRC trong chế độ RTU của Modbus dài bao nhiêu bit?",
+    "options": {
+      "A": "8",
+      "B": "16",
+      "C": "24",
+      "D": "32"
+    },
+    "answer": "B",
+    "explanation": "CRC 16 bit, đa thức G = 1010 0000 0000 0001.",
+    "contexts": [
+      "Mã CRC được áp dụng trong chế độ RTU dài 16 bit. Đa thức phát được sử dụng G = 1010 0000 0000 0001. Khi đưa vào khung thông báo, byte thấp của mã CRC được gửi đi trước, tiếp sau là byte cao."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "difficulty": "medium"
+  },
+  {
+    "id": 15,
+    "question": "Fast Ethernet được chuẩn hóa trong chuẩn nào?",
+    "options": {
+      "A": "IEEE 802.3u",
+      "B": "IEEE 802.4",
+      "C": "IEEE 802.5",
+      "D": "IEEE 802.12"
+    },
+    "answer": "A",
+    "explanation": "Fast Ethernet chuẩn hóa trong IEEE 802.3u, 100 Mbit/s.",
+    "contexts": [
+      "Fast Ethernet là sự phát triển tiếp theo của Ethernet, được chuẩn hóa trong IEEE 802.3u. Fast Ethernet cho phép truyền với tốc độ 100 Mbit/s."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "difficulty": "easy"
+  },
+  {
+    "id": 16,
+    "question": "Tốc độ baud được định nghĩa là gì?",
+    "options": {
+      "A": "Số bit truyền trong một giây",
+      "B": "Số lần tín hiệu thay đổi giá trị tham số thông tin trong một giây",
+      "C": "Số byte truyền trong một giây",
+      "D": "Số khung truyền trong một giây"
+    },
+    "answer": "B",
+    "explanation": "Tốc độ baud là số lần tín hiệu thay đổi giá trị tham số thông tin trong một giây.",
+    "contexts": [
+      "Tốc độ baud được định nghĩa là số lần tín hiệu thay đổi giá trị tham số thông tin (ví dụ biên độ) trong một giây và có đơn vị là *Baud*."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "difficulty": "easy"
+  },
+  {
+    "id": 17,
+    "question": "Token trong phương pháp Token Passing là gì?",
+    "options": {
+      "A": "Một bức điện dài chứa dữ liệu quá trình",
+      "B": "Một bức điện ngắn không mang dữ liệu dùng như chìa khóa",
+      "C": "Địa chỉ của trạm chủ",
+      "D": "Một mã kiểm lỗi"
+    },
+    "answer": "B",
+    "explanation": "Token là bức điện ngắn không mang dữ liệu, trạm giữ token mới được gửi.",
+    "contexts": [
+      "Token là một bức điện ngắn không mang dữ liệu, có cấu trúc đặc biệt để phân biệt với các bức điện mang thông tin nguồn, được dùng tương tự như một chìa khóa. Một trạm được quyền truy nhập bus và gửi thông tin đi chỉ trong thời gian nó được giữ token."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "difficulty": "easy"
+  },
+  {
+    "id": 18,
+    "question": "Nếu một phương pháp chỉ phát hiện chắc chắn k bit lỗi thì khoảng cách Hamming bằng bao nhiêu?",
+    "options": {
+      "A": "k-1",
+      "B": "k",
+      "C": "k+1",
+      "D": "2k"
+    },
+    "answer": "C",
+    "explanation": "HD = k+1.",
+    "contexts": [
+      "Khoảng cách Hamming (gọi theo nhà khoa học Mỹ R.W. Hamming) là thông số đặc trưng cho độ bền vững của một mã dữ liệu, hay nói cách khác chính là khả năng phát hiện lỗi của một phương pháp bảo toàn dữ liệu.",
+      "Nếu trong một bức điện chỉ có thể phát hiện một cách chắc chắn *k* bit bị lỗi, thì HD = *k*+1."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "difficulty": "medium"
+  },
+  {
+    "id": 19,
+    "question": "Trong Foundation Fieldbus, chỉ loại thiết bị nào có thể trở thành LAS?",
+    "options": {
+      "A": "Basic Device",
+      "B": "Link Master",
+      "C": "Bộ lặp",
+      "D": "Thiết bị trường PA"
+    },
+    "answer": "B",
+    "explanation": "Chỉ trạm chủ liên kết (Link Master) mới có thể trở thành LAS.",
+    "contexts": [
+      "Một thiết bị với vai trò trạm chủ - được gọi là Link Active Scheduler (LAS) - có chức năng phân chia và kiểm soát quyền truy nhập cho toàn bộ mạng. Tuy nhiên, bộ LAS không nhất thiết tham gia vào các hoạt động giao tiếp, trao đổi dữ liệu trong mạng. Các thiết bị mạng Foundation Fieldbus được chia làm hai loại là thiết bị cơ sở (*Basic Device*) và trạm chủ liên kết (*Link Master*). Chỉ các trạm chủ liên kết mới có khả năng trở thành bộ LAS (*Link Active Scheduler*)."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "difficulty": "medium"
+  },
+  {
+    "id": 20,
+    "question": "Gateway có nhiệm vụ chính là gì?",
+    "options": {
+      "A": "Khuếch đại tín hiệu",
+      "B": "Chuyển đổi giao thức ở cấp cao",
+      "C": "Phân vùng xung đột",
+      "D": "Chuyển đổi môi trường truyền ở lớp vật lý"
+    },
+    "answer": "B",
+    "explanation": "Gateway chuyển đổi giao thức ở cấp cao, thường bằng phần mềm.",
+    "contexts": [
+      "Gateway được sử dụng để liên kết các hệ thống mạng khác nhau (các hệ thống bus khác nhau). Nhiệm vụ chính của gateway là chuyển đổi giao thức ở cấp cao, thường được thực hiện bằng các thành phần phần mềm."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "difficulty": "easy"
+  },
+  {
+    "id": 21,
+    "question": "Trong CAN, khi bit 0 là mức trội, thông báo nào thắng khi phân xử truy nhập bus?",
+    "options": {
+      "A": "Thông báo có mã căn cước lớn nhất",
+      "B": "Thông báo có mã căn cước nhỏ nhất",
+      "C": "Thông báo gửi trước",
+      "D": "Thông báo dài nhất"
+    },
+    "answer": "B",
+    "explanation": "Bit 0 lấn át nên mã căn cước nhỏ nhất có ưu tiên cao nhất.",
+    "contexts": [
+      "Trong trường hợp thực hiện bit giá trị 0 ứng với mức trội và bit giá trị 1 ứng với mức lặn, bit 0 sẽ lấn át. Vì vậy, một thông báo có mã căn cước nhỏ nhất sẽ được tiếp tục phát."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "difficulty": "medium"
+  },
+  {
+    "id": 22,
+    "question": "Với CSMA/CA ở tốc độ 1 Mbit/s, chiều dài dây dẫn phải nhỏ hơn bao nhiêu?",
+    "options": {
+      "A": "40 m",
+      "B": "100 m",
+      "C": "1000 m",
+      "D": "2500 m"
+    },
+    "answer": "B",
+    "explanation": "Điều kiện lv < 100.000.000 cho l < 100 m.",
+    "contexts": [
+      "Điều kiện để thực hiện theo cơ chế trên là mỗi trạm đều phải nhận được tín hiệu phản hồi tương ứng với bit vừa gửi, trước khi gửi một bit tiếp theo, như vậy mới có khả năng dừng lại kịp thời khi xảy ra xung đột cũng như để bit tiếp theo không bị ảnh hưởng.",
+      "Ví dụ, với tốc độ truyền là 1Mbit/s thì chiều dài dây dẫn phải nhỏ hơn 100m."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "difficulty": "hard"
+  },
+  {
+    "id": 23,
+    "question": "Một kỹ sư cần đường trục DeviceNet dài 400 m. Tốc độ cao nhất có thể chọn là bao nhiêu?",
+    "options": {
+      "A": "125 kbit/s",
+      "B": "250 kbit/s",
+      "C": "500 kbit/s",
+      "D": "1 Mbit/s"
+    },
+    "answer": "A",
+    "explanation": "250 kbit/s chỉ cho 250 m, 500 kbit/s chỉ 100 m.",
+    "contexts": [
+      "Ba tốc độ truyền được qui định là 125 kbit/s, 250 kbit/s và 500 kbit/s, tương ứng với các chiều dài tối đa của đường trục là 500 m, 250 m và 100 m.",
+      "Một mạng DeviceNet cho phép ghép nối tối đa 64 trạm. Khác với CAN, mỗi thành viên trong một mạng DeviceNet được đặt một địa chỉ trong khoảng từ 0-63, được gọi là MAC-ID (*Medium Access Control Identifier*)."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "difficulty": "hard"
+  },
+  {
+    "id": 24,
+    "question": "Theo thuật toán BEB, xác suất hai trạm Ethernet xung đột tới lần thứ 3 là bao nhiêu?",
+    "options": {
+      "A": "0,5",
+      "B": "0,25",
+      "C": "0,125",
+      "D": "0,015625"
+    },
+    "answer": "C",
+    "explanation": "0,5/4 = 0,125.",
+    "contexts": [
+      "Theo thuật toán BEB, xác suất hai trạm xung đột tới lần thứ 2 là 0,5, lần thứ 3 là 0,5/4 = 0,125, lần thứ 4 là 0,125/8 = 0,015625,..."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "difficulty": "medium"
+  },
+  {
+    "id": 25,
+    "question": "Khoảng cách Hamming của bit chẵn lẻ một chiều là bao nhiêu?",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "answer": "B",
+    "explanation": "Chỉ phát hiện chắc chắn 1 bit lỗi nên HD luôn bằng 2.",
+    "contexts": [
+      "Nói một cách khác, số bit lỗi chắc chắn phát hiện được ở đây là chỉ 1. Vì vậy, khoảng cách Hamming của phương pháp bit chẵn lẻ một chiều luôn là 2.",
+      "Dãy bit mang thông tin nguồn được sắp xếp lại thành từng khối vuông (trong tưởng tượng), coi như có hai chiều. Trong thực tế người ta hay chọn 7 hàng và 7 cột. Việc tính bit  chẵn lẻ được thực hiện theo cả hai chiều hàng và cột."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "difficulty": "medium"
+  },
+  {
+    "id": 26,
+    "question": "Trở đặc tính của cáp đồng trục dải cơ sở là bao nhiêu?",
+    "options": {
+      "A": "50 Ω",
+      "B": "75 Ω",
+      "C": "100 Ω",
+      "D": "120 Ω"
+    },
+    "answer": "A",
+    "explanation": "Dải cơ sở 50 Ω, dải rộng 75 Ω.",
+    "contexts": [
+      "Người ta phân biệt hai loại cấp đồng trục là cáp dải cơ sở (*baseband coax*) và cáp dải rộng (*broadband coax*). Loại thứ nhất có trở đặc tính là 50Ω, được sử dụng rộng rãi trong truyền dữ liệu, trong khi loại thứ hai có trở đặc tính 75Ω, thường được sử dụng là môi trường truyền tín hiệu tương tự."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "difficulty": "easy"
+  },
+  {
+    "id": 27,
+    "question": "RS-422 thích hợp cho phạm vi truyền tới bao nhiêu mét mà không cần bộ lặp?",
+    "options": {
+      "A": "15 m",
+      "B": "100 m",
+      "C": "1200 m",
+      "D": "3000 m"
+    },
+    "answer": "C",
+    "explanation": "RS-422 truyền tới 1200 m không cần bộ lặp.",
+    "contexts": [
+      "Khác với RS-232, RS-422 sử dụng tín hiệu điện áp chênh lệch đối xứng giữa hai dây dẫn A và B, nhờ vậy giảm được nhiễu và cho phép tăng chiều dài dây dẫn một cách đáng kể. RS-422 thích hợp cho phạm vi truyền dẫn tới 1200 mét mà không cần bộ lặp.",
+      "Tuy vậy, trong thực tế RS-422 thường chỉ được dùng để ghép nối điểm-điểm với mục đích thay thế RS-232 cho khoảng cách truyền thông lớn và tốc độ cao hơn."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "difficulty": "easy"
+  },
+  {
+    "id": 28,
+    "question": "Ưu điểm chính của chế độ RTU so với ASCII trong Modbus là gì?",
+    "options": {
+      "A": "Cho phép khoảng trống 1 giây giữa hai ký tự",
+      "B": "Hiệu suất cao hơn",
+      "C": "Dùng mã LRC",
+      "D": "Không cần parity"
+    },
+    "answer": "B",
+    "explanation": "RTU gửi mỗi byte thành một ký tự 8 bit nên hiệu suất cao hơn.",
+    "contexts": [
+      "Khi các thiết bị trong một mạng Modbus chuẩn giao tiếp với chế độ ASCII (*American Standard Code for Information Interchange*), mỗi byte trong thông báo được gửi thành hai ký tự ASCII 7 bit, trong đó mỗi ký tự biểu diễn một chữ số hex. Ưu điểm của chế độ truyền này là nó cho phép một khoảng thời gian trống tối đa một giây giữa hai ký tự mà không gây ra lỗi.",
+      "Khi các thiết bị trong một mạng Modbus chuẩn được đặt chế độ RTU (*Remote Terminal Unit*), mỗi byte trong thông báo được gửi thành một ký tự 8 bit. Ưu điểm chính của chế độ truyền này so với chế độ ASCII là hiệu suất cao hơn. Tuy nhiên, mỗi thông báo phải được truyền thành một dòng liên tục.",
+      "Hơn thế nữa, cả khung thông báo lại được kiểm soát một lần nữa bằng mã LRC (chế độ ASCII) hoặc mã CRC (chế độ RTU)."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "difficulty": "medium"
+  },
+  {
+    "id": 29,
+    "question": "Vì sao FMS và DP có thể cùng hoạt động trên một đường truyền vật lý?",
+    "options": {
+      "A": "Cùng lớp ứng dụng",
+      "B": "Cùng kỹ thuật truyền dẫn và phương pháp truy nhập bus",
+      "C": "Cùng dùng MBP",
+      "D": "Cùng tốc độ 31,25 kbit/s"
+    },
+    "answer": "B",
+    "explanation": "FMS và DP dùng cùng kỹ thuật truyền dẫn và phương pháp truy nhập bus.",
+    "contexts": [
+      "PROFIBUS-FMS và PROFIBUS-DP sử dụng cùng một kỹ thuật truyền dẫn và phương pháp truy nhập bus, vì vậy có thể cùng hoạt động trên một đường truyền vật lý duy nhất."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "difficulty": "easy"
+  },
+  {
+    "id": 30,
+    "question": "Foundation Fieldbus có 30 thiết bị trên đường trục thì đường nhánh được dài tối đa bao nhiêu?",
+    "options": {
+      "A": "1 m",
+      "B": "30 m",
+      "C": "60 m",
+      "D": "120 m"
+    },
+    "answer": "A",
+    "explanation": "Từ 25 trạm trở lên, đường nhánh tối đa 1 m.",
+    "contexts": [
+      "Trong cấu trúc đường trục/đường nhánh, đường nhánh (được gọi là *spur*) có thể có chiều dài từ 1-120 mét, tùy theo số lượng thiết bị tham gia. Ví dụ, với số trạm từ 1-12 thì chiều dài đường nhánh có thể là 120 mét,",
+      "nhưng với số trạm từ 25 trở lên đường nhánh chỉ được phép dài tối đa 1 mét."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MC",
+    "difficulty": "medium"
+  },
+  {
+    "id": 31,
+    "question": "Những phương pháp truy nhập bus nào thuộc nhóm tiền định?",
+    "options": {
+      "A": "Master/Slave",
+      "B": "TDMA",
+      "C": "Token Passing",
+      "D": "CSMA/CD",
+      "E": "CSMA/CA"
+    },
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Tiền định gồm chủ/tớ, TDMA, Token Passing; CSMA/CD, CSMA/CA là ngẫu nhiên.",
+    "contexts": [
+      "Với các phương pháp tiền định, trình tự truy nhập bus được xác định rõ ràng.",
+      "Ngược lại, trong các phương pháp ngẫu nhiên trình tự truy nhập bus không được quy định chặt chẽ trước, mà để xảy ra hoàn toàn theo nhu cầu của các trạm."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "difficulty": "medium"
+  },
+  {
+    "id": 32,
+    "question": "Những đặc điểm nào đúng với mã Manchester?",
+    "options": {
+      "A": "Tần số tương đương tần số nhịp bus",
+      "B": "Mang thông tin đồng bộ hóa",
+      "C": "Triệt tiêu dòng một chiều khi dùng tín hiệu lưỡng cực",
+      "D": "Nhiễu xạ rất nhỏ",
+      "E": "Không bền vững với nhiễu"
+    },
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Manchester có nhiễu xạ tương đối lớn do tần số cao và rất bền vững với nhiễu.",
+    "contexts": [
+      "Như thấy rõ trên *Hình 2.28*, đặc điểm của tín hiệu là có tần số tương đương với tần số nhịp bus, các xung của nó có thể sử dụng trong việc đồng bộ hóa giữa bên gửi và bên nhận.",
+      "Nhưng ngược lại, nhiễu xạ của tín hiệu cũng tương đối lớn bởi tần số cao.",
+      "Đặc điểm tín hiệu là tần số thấp, không mang thông tin đồng bộ hóa và không tồn tại dòng một chiều. Sử dụng các xung có hình sin ở đây sẽ giảm nhiễu xạ một cách đáng kể. Hơn thế nữa, cũng như mã Manchester, mã AFP rất bền vững đối với tác động của nhiễu từ bên ngoài."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "difficulty": "medium"
+  },
+  {
+    "id": 33,
+    "question": "Những phương pháp mã hóa nào cho phép đồng tải nguồn?",
+    "options": {
+      "A": "NRZ",
+      "B": "RZ",
+      "C": "Manchester",
+      "D": "FSK"
+    },
+    "answer": [
+      "C",
+      "D"
+    ],
+    "explanation": "NRZ và RZ không triệt tiêu dòng một chiều.",
+    "contexts": [
+      "Tín hiệu không được triệt tiêu dòng một chiều, ngay cả khi sử dụng tín hiệu lưỡng cực, nên không có khả năng đồng tải nguồn.",
+      "Nhờ tính chất điều hòa của tín hiệu mà dòng một chiều được triệt tiêu, nên có thể sử dụng chính đường truyền để đồng tải nguồn nuôi các thiết bị kết nối mạng."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "difficulty": "medium"
+  },
+  {
+    "id": 34,
+    "question": "Những nhược điểm nào thuộc cấu trúc bus?",
+    "options": {
+      "A": "Phải gán địa chỉ thủ công cho từng trạm",
+      "B": "Phải hạn chế số trạm trong một đoạn mạng",
+      "C": "Đứt đường dẫn làm ngừng cả hệ thống",
+      "D": "Một trạm hỏng làm tê liệt cả mạng",
+      "E": "Khó áp dụng cáp quang"
+    },
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "E"
+    ],
+    "explanation": "Một trạm hỏng không ảnh hưởng phần mạng còn lại.",
+    "contexts": [
+      "Bên cạnh việc tiết kiệm dây dẫn thì tính đơn giản, dễ thực hiện là những ưu điểm chính của cấu trúc bus, nhờ vậy mà cấu trúc này phổ biến nhất trong các hệ thống mạng truyền thông công nghiệp.",
+      "Trường hợp đường dẫn bị đứt, hoặc do ngắn mạch trong phần kết nối bus của một trạm bị hỏng đều dẫn đến ngừng hoạt động của cả hệ thống. Việc định vị lỗi ở đây cũng gặp rất nhiều khó khăn.",
+      "Ưu điểm cơ bản của mạng cấu trúc theo kiểu này là mỗi một nút đồng thời có thể là một bộ khuếch đại, do vậy khi thiết kế mạng theo kiểu cấu trúc vòng có thể thực hiện với khoảng cách và số trạm rất lớn.",
+      "Một ưu điểm tiếp theo của cấu trúc mạch vòng là khả năng xác định vị trí xảy ra sự cố, ví dụ đứt dây hay một trạm ngừng làm việc. Tuy nhiên, sự hoạt động bình thường của mạng còn trong trường hợp này chỉ có thể tiếp tục với một đường dây dự phòng như ở FDDI."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "difficulty": "medium"
+  },
+  {
+    "id": 35,
+    "question": "Những ưu điểm nào thuộc cấu trúc mạch vòng tích cực?",
+    "options": {
+      "A": "Mỗi nút có thể là bộ khuếch đại",
+      "B": "Đạt khoảng cách và số trạm rất lớn",
+      "C": "Xác định được vị trí sự cố",
+      "D": "Tiết kiệm dây nhất",
+      "E": "Không cần đường dự phòng để chịu sự cố"
+    },
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Muốn hoạt động tiếp khi có sự cố phải có đường dây dự phòng.",
+    "contexts": [
+      "Bên cạnh việc tiết kiệm dây dẫn thì tính đơn giản, dễ thực hiện là những ưu điểm chính của cấu trúc bus, nhờ vậy mà cấu trúc này phổ biến nhất trong các hệ thống mạng truyền thông công nghiệp.",
+      "Trường hợp đường dẫn bị đứt, hoặc do ngắn mạch trong phần kết nối bus của một trạm bị hỏng đều dẫn đến ngừng hoạt động của cả hệ thống. Việc định vị lỗi ở đây cũng gặp rất nhiều khó khăn.",
+      "Ưu điểm cơ bản của mạng cấu trúc theo kiểu này là mỗi một nút đồng thời có thể là một bộ khuếch đại, do vậy khi thiết kế mạng theo kiểu cấu trúc vòng có thể thực hiện với khoảng cách và số trạm rất lớn.",
+      "Một ưu điểm tiếp theo của cấu trúc mạch vòng là khả năng xác định vị trí xảy ra sự cố, ví dụ đứt dây hay một trạm ngừng làm việc. Tuy nhiên, sự hoạt động bình thường của mạng còn trong trường hợp này chỉ có thể tiếp tục với một đường dây dự phòng như ở FDDI."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "difficulty": "medium"
+  },
+  {
+    "id": 36,
+    "question": "Những phát biểu nào đúng về CSMA/CD?",
+    "options": {
+      "A": "Mỗi trạm nghe đường dẫn trước khi phát",
+      "B": "Khi xung đột, các trạm hủy bức điện và chờ ngẫu nhiên",
+      "C": "Thời gian phản ứng tiền định",
+      "D": "Thêm/bớt trạm không ảnh hưởng hệ thống",
+      "E": "Không ràng buộc chiều dài bức điện"
+    },
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "CSMA/CD bất định và ràng buộc chiều dài bức điện tối thiểu.",
+    "contexts": [
+      "Nhược điểm của CSMA/CD là tính bất định của thời gian phản ứng. Các trạm đều bình đẳng như nhau nên quá trình chờ ở một trạm có thể lặp đi lặp lại, không xác định được tương đối chính xác thời gian. Hiệu suất sử dụng đường truyền vì thế cũng thấp. Rõ ràng, nếu như không kết hợp thêm với các kỹ thuật khác thì phương pháp này không thích hợp với các cấp thấp, đòi hỏi trao đổi dữ liệu định kỳ, thời gian thực.",
+      "Hệ quả của điều kiện ràng buộc này là hiệu suất truyền thông sẽ rất thấp nếu như dữ liệu cần trao đổi không lớn. Một lần nữa, ta thấy rằng phương pháp này không thích hợp lắm cho các hệ thống mạng cấp thấp."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "difficulty": "medium"
+  },
+  {
+    "id": 37,
+    "question": "Những hệ thống nào được sách nêu là có cấu trúc bus?",
+    "options": {
+      "A": "PROFIBUS",
+      "B": "CAN",
+      "C": "INTERBUS",
+      "D": "AS-i",
+      "E": "FDDI"
+    },
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "INTERBUS và FDDI dùng cấu trúc mạch vòng.",
+    "contexts": [
+      "Bên cạnh việc tiết kiệm dây dẫn thì tính đơn giản, dễ thực hiện là những ưu điểm chính của cấu trúc bus, nhờ vậy mà cấu trúc này phổ biến nhất trong các hệ thống mạng truyền thông công nghiệp.",
+      "Trường hợp đường dẫn bị đứt, hoặc do ngắn mạch trong phần kết nối bus của một trạm bị hỏng đều dẫn đến ngừng hoạt động của cả hệ thống. Việc định vị lỗi ở đây cũng gặp rất nhiều khó khăn.",
+      "Ưu điểm cơ bản của mạng cấu trúc theo kiểu này là mỗi một nút đồng thời có thể là một bộ khuếch đại, do vậy khi thiết kế mạng theo kiểu cấu trúc vòng có thể thực hiện với khoảng cách và số trạm rất lớn.",
+      "Một ưu điểm tiếp theo của cấu trúc mạch vòng là khả năng xác định vị trí xảy ra sự cố, ví dụ đứt dây hay một trạm ngừng làm việc. Tuy nhiên, sự hoạt động bình thường của mạng còn trong trường hợp này chỉ có thể tiếp tục với một đường dây dự phòng như ở FDDI."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "difficulty": "medium"
+  },
+  {
+    "id": 38,
+    "question": "Những đặc điểm nào đúng với cáp STP so với UTP?",
+    "options": {
+      "A": "Có lớp che chắn riêng cho từng đôi dây",
+      "B": "Chống nhiễu tốt hơn",
+      "C": "Rẻ hơn",
+      "D": "Tỏa ít nhiễu hơn"
+    },
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "STP đắt hơn UTP.",
+    "contexts": [
+      "Sự khác nhau giữa STP và UTP ở chỗ, ngoài vỏ bọc chung bên ngoài của cả cáp thì STP còn có thêm một lớp che chắn riêng cho từng đôi dây, như thấy trên *Hình 3.3*.",
+      "Điện trở đặc tính của STP và UTP thường là 120Ω. Đặc điểm của STP là khả năng chống tác động nhiễu từ bên ngoài cao hơn nhiều so với UTP, trong khi bản thân STP cũng tỏa ít nhiễu hơn ra môi trường xung quanh.",
+      "Do dải tần bị hạn chế và nhạy cảm với nhiễu, tốc độ truyền sử dụng UTP trong các hệ thống mạng truyền thông công nghiệp thường bị hạn chế ở mức 167 kbit/s, cũng như chiều dài đường truyền tối đa không dùng bộ lặp là 200m."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "difficulty": "easy"
+  },
+  {
+    "id": 39,
+    "question": "Những phát biểu nào đúng về cáp quang?",
+    "options": {
+      "A": "Chỉ hỗ trợ liên kết điểm-điểm",
+      "B": "Không chịu tác động của nhiễu điện từ",
+      "C": "Sợi chất dẻo truyền xa hàng chục km",
+      "D": "Nâng cao độ bảo mật thông tin"
+    },
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Sợi chất dẻo chỉ tối đa 80 m.",
+    "contexts": [
+      "Lưu ý rằng, cáp quang chỉ hỗ trợ phương pháp liên kết điểm-điểm, vì thế các cấu trúc mạng được sử dụng phổ biến là hình sao hoặc cấu trúc vòng (tích cực).",
+      "Cấu trúc đường thẳng, liên kết đa điểm gây khó khăn trong việc áp dụng các công nghệ truyền tín hiệu mới như sử dụng cáp quang."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "difficulty": "medium"
+  },
+  {
+    "id": 40,
+    "question": "Những phát biểu nào đúng về bộ chuyển mạch (switch)?",
+    "options": {
+      "A": "Chỉ chuyển bức điện tới cổng trạm đích",
+      "B": "Phân vùng xung đột",
+      "C": "Rẻ hơn bộ chia",
+      "D": "Cải thiện tính năng thời gian thực của Ethernet"
+    },
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Switch đắt hơn nhiều so với hub.",
+    "contexts": [
+      "Giống như một ổ chia điện, bộ chia chỉ có chức năng đơn thuần là phân chia và chuyển tiếp thông tin từ một cổng sang tất cả các cổng còn lại.",
+      "Khác với một bộ chia, một bộ chuyển mạch đóng vai trò chủ động, kiểm soát toàn bộ các hoạt động giao tiếp trong mạng. Thông tin từ một trạm gửi tới một trạm khác không được chuyển tới các cổng khác ngoài cổng tương ứng với trạm đích.",
+      "Một bộ chuyển mạch có chi phí cao hơn nhiều so với một bộ chia, nhưng nâng cao hiệu suất của hệ thống một cách đáng kể nhờ chức năng phân vùng xung đột."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "difficulty": "easy"
+  },
+  {
+    "id": 41,
+    "question": "Những biện pháp kiểm soát lỗi nào được CAN áp dụng?",
+    "options": {
+      "A": "So sánh mức tín hiệu bit gửi đi với bus",
+      "B": "Mã CRC",
+      "C": "Nhồi bit",
+      "D": "Bit chẵn lẻ hai chiều"
+    },
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "CAN còn kiểm soát khung thông báo; không dùng parity 2 chiều.",
+    "contexts": [
+      "Tỉ lệ lỗi còn lại (xác suất một thông báo còn bị lỗi không phát hiện) nhỏ hơn $4.7 \\cdot 10^{-11}$."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "difficulty": "hard"
+  },
+  {
+    "id": 42,
+    "question": "Những phát biểu nào đúng về mã căn cước trong CAN?",
+    "options": {
+      "A": "Biểu diễn ý nghĩa dữ liệu trong thông báo",
+      "B": "Là địa chỉ đích của thông báo",
+      "C": "Đồng thời là mức ưu tiên",
+      "D": "Dùng để các trạm lọc thông báo"
+    },
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "Mã căn cước không phải địa chỉ đích.",
+    "contexts": [
+      "Mã căn cước không nói lên địa chỉ đích của thông báo, mà chỉ biểu diễn ý nghĩa của dữ liệu trong thông báo.",
+      "Thực tế, mã căn cước không những mang ý nghĩa của dữ liệu trong thông báo, mà còn đồng thời được sử dụng là mức ưu tiên."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "difficulty": "medium"
+  },
+  {
+    "id": 43,
+    "question": "Những tốc độ truyền nào được DeviceNet quy định?",
+    "options": {
+      "A": "125 kbit/s",
+      "B": "250 kbit/s",
+      "C": "500 kbit/s",
+      "D": "1 Mbit/s"
+    },
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "DeviceNet chỉ quy định ba tốc độ này.",
+    "contexts": [
+      "Ba tốc độ truyền được qui định là 125 kbit/s, 250 kbit/s và 500 kbit/s, tương ứng với các chiều dài tối đa của đường trục là 500 m, 250 m và 100 m."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "difficulty": "easy"
+  },
+  {
+    "id": 44,
+    "question": "Những phát biểu nào đúng về phương pháp chủ/tớ?",
+    "options": {
+      "A": "Kết nối trạm tớ đơn giản, ít tốn kém",
+      "B": "Độ tin cậy phụ thuộc một trạm chủ",
+      "C": "Hiệu suất trao đổi giữa các trạm tớ cao",
+      "D": "Chu kỳ bus tính trước được tương đối chắc chắn"
+    },
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Trao đổi giữa các trạm tớ bị giảm hiệu suất vì qua trạm chủ.",
+    "contexts": [
+      "Một nhược điểm của phương pháp kiểm soát tập trung chủ/tớ là hiệu suất trao đổi thông tin giữa các trạm tớ bị giảm do phải dữ liệu phải đi qua khâu trung gian là trạm chủ, dẫn đến giảm hiệu suất sử dụng đường truyền.",
+      "Một hạn chế nữa của phương pháp này là độ tin cậy của hệ thống truyền thông phụ thuộc hoàn toàn vào một trạm chủ duy nhất.",
+      "Chính vì hai lý do nêu trên, phương pháp chủ/tớ chỉ được dùng phổ biến trong các hệ thống bus cấp thấp, tức bus trường hay bus thiết bị, khi việc trao đổi thông tin hầu như chỉ diễn ra giữa trạm chủ là thiết bị điều khiển và các trạm tớ là thiết bị trường hoặc các module vào/ra phân tán."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "difficulty": "medium"
+  },
+  {
+    "id": 45,
+    "question": "Những phát biểu nào đúng về bus trường so với bus hệ thống?",
+    "options": {
+      "A": "Thời gian phản ứng tiêu biểu 0,1 tới vài ms",
+      "B": "Mỗi bức điện thường chỉ vài byte",
+      "C": "Yêu cầu tốc độ truyền cao hơn bus hệ thống",
+      "D": "Yêu cầu thời gian thực ngặt nghèo hơn"
+    },
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Bus hệ thống yêu cầu tốc độ cao hơn bus trường.",
+    "contexts": [
+      "Thời gian phản ứng tiêu biểu nằm trong phạm vi từ 0,1 tới vài miligiây. Trong khi đó, yêu cầu về lượng thông tin trong một bức điện thường chỉ hạn chế trong khoảng một vài byte, vì vậy tốc độ truyền thông thường chỉ cần ở phạm vi Mbit/s hoặc thấp hơn.",
+      "Thời gian phản ứng tiêu biểu nằm trong khoảng một vài trăm miligiây, trong khi lưu lượng thông tin cần trao đổi lớn hơn nhiều so với bus trường. Tốc độ truyền thông tiêu biểu của bus hệ thống nằm trong phạm vi từ vài trăm kbit/s đến vài Mbit/s."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "difficulty": "medium"
+  },
+  {
+    "id": 46,
+    "question": "Những phát biểu nào đúng về PROFIBUS-PA?",
+    "options": {
+      "A": "Dùng kỹ thuật truyền dẫn MBP",
+      "B": "Giống DP từ lớp FDL trở lên",
+      "C": "Mỗi thiết bị PA được coi như một DP-Slave",
+      "D": "Dùng RS-485 tốc độ 12 Mbit/s"
+    },
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "PA dùng MBP, 31,25 kbit/s.",
+    "contexts": [
+      "Xét theo mô hình qui chiếu OSI, PROFIBUS-PA giống hoàn toàn PROFIBUS-DP từ lớp liên kết dữ liệu (FDL) trở lên. Vì vậy việc ghép nối giữa hai hệ thống có thể thực hiện đơn giản qua các bộ chuyển đổi (DP/PA-Link hoặc DP/PA-Coupler), như được minh họa trên *Hình 4.9*. Mỗi thiết bị trường PA cũng được coi như một DP-Slave."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "difficulty": "medium"
+  },
+  {
+    "id": 47,
+    "question": "Những phát biểu nào đúng về UDP?",
+    "options": {
+      "A": "Dịch vụ không có nối",
+      "B": "Đảm bảo trình tự gói đến đích",
+      "C": "Đơn giản, xử lý giao thức tối thiểu",
+      "D": "SNMP là ví dụ dựa trên UDP"
+    },
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "UDP không đảm bảo trình tự gói.",
+    "contexts": [
+      "TCP hỗ trợ việc trao đổi dữ liệu trên cơ sở dịch vụ có nối.",
+      "Khác với TCP, UDP cung cấp dịch vụ không có nối cho việc gửi dữ liệu mà không đảm bảo tuyệt đối đến đích, không đảm bảo trình tự đến đích của các gói dữ liệu. Tuy nhiên, UDP lại đơn giản và hiệu suất, chỉ đòi hỏi một cơ chế xử lý giao thức tối thiểu, vì vậy thường được dùng làm cơ sở thực hiện các giao thức cao cấp theo yêu cầu riêng của người sử dụng; một ví dụ tiêu biểu là giao thức SNMP."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "difficulty": "easy"
+  },
+  {
+    "id": 48,
+    "question": "Những phát biểu nào đúng về bộ lặp?",
+    "options": {
+      "A": "Sao chép, khuếch đại và hồi phục tín hiệu",
+      "B": "Nối các đoạn mạng giống nhau về giao thức và đường truyền",
+      "C": "Có địa chỉ riêng",
+      "D": "Vẫn được coi là một trạm trong mạng"
+    },
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Bộ lặp không có địa chỉ riêng.",
+    "contexts": [
+      "Khác với một bộ khuếch đại tín hiệu, một bộ lặp không chỉ làm nhiệm vụ khuếch đại các tín hiệu bị suy giảm, mà còn chỉnh dạng và tái tạo tín hiệu trong trường hợp tín hiệu bị nhiễu."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "difficulty": "medium"
+  },
+  {
+    "id": 49,
+    "question": "Những đặc điểm nào là yêu cầu kỹ thuật đặt ra cho AS-i?",
+    "options": {
+      "A": "Đồng tải nguồn trên cáp hai dây",
+      "B": "Cho phép cấu trúc đường thẳng và cây",
+      "C": "Giao diện mạng giá rất thấp",
+      "D": "Tốc độ truyền cỡ Gbit/s"
+    },
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "AS-i chỉ 167 kbit/s.",
+    "contexts": [
+      "Từ một thực tế là hơn 80% cảm biến và cơ cấu chấp hành trong một hệ thống máy móc làm việc với các biến logic, cho nên việc nối mạng chúng trước phải đáp ứng được yêu cầu về giá thành thấp cũng như lắp đặt, vận hành và bảo dưỡng đơn giản.",
+      "Khả năng đồng tải nguồn, tức dữ liệu và dòng nuôi cho toàn bộ các cảm biến và một phần lớn các cơ cấu chấp hành phải được truyền tải trên cùng một cáp hai dây."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "difficulty": "medium"
+  },
+  {
+    "id": 50,
+    "question": "Ở Modbus, chế độ nào dùng mã kiểm lỗi nào?",
+    "options": {
+      "A": "ASCII dùng LRC",
+      "B": "RTU dùng CRC",
+      "C": "ASCII dùng CRC",
+      "D": "RTU dùng LRC"
+    },
+    "answer": [
+      "A",
+      "B"
+    ],
+    "explanation": "Khung ASCII kiểm soát bằng LRC, khung RTU bằng CRC.",
+    "contexts": [
+      "Khi các thiết bị trong một mạng Modbus chuẩn giao tiếp với chế độ ASCII (*American Standard Code for Information Interchange*), mỗi byte trong thông báo được gửi thành hai ký tự ASCII 7 bit, trong đó mỗi ký tự biểu diễn một chữ số hex. Ưu điểm của chế độ truyền này là nó cho phép một khoảng thời gian trống tối đa một giây giữa hai ký tự mà không gây ra lỗi.",
+      "Khi các thiết bị trong một mạng Modbus chuẩn được đặt chế độ RTU (*Remote Terminal Unit*), mỗi byte trong thông báo được gửi thành một ký tự 8 bit. Ưu điểm chính của chế độ truyền này so với chế độ ASCII là hiệu suất cao hơn. Tuy nhiên, mỗi thông báo phải được truyền thành một dòng liên tục.",
+      "Hơn thế nữa, cả khung thông báo lại được kiểm soát một lần nữa bằng mã LRC (chế độ ASCII) hoặc mã CRC (chế độ RTU)."
+    ],
+    "source": "Mang_truyen_thong_cong_nghiep_-_Hoang_Minh_Son_sach.md",
+    "question_type": "MMC",
+    "difficulty": "easy"
+  }
+]
