@@ -1,0 +1,362 @@
+[
+  {
+    "question": "Truyền bit song song và truyền bit nối tiếp khác nhau như thế nào, và mạng công nghiệp dùng phương pháp nào?",
+    "ground_truth": "Truyền song song truyền nhiều bit đồng thời qua nhiều kênh dẫn, tốc độ phụ thuộc độ rộng bus nhưng phải giải quyết đồng bộ hóa, giá thành cao nên chỉ dùng ở khoảng cách nhỏ (như bus nội bộ máy tính). Truyền nối tiếp chuyển từng bit tuần tự qua một đường truyền duy nhất, tốc độ bit bị hạn chế nhưng đơn giản, độ tin cậy cao; tất cả các mạng truyền thông công nghiệp đều dùng truyền nối tiếp.",
+    "contexts": [
+      "Chính vì nhiều bit được truyền đi đồng thời, vấn đề đồng bộ hóa tại nơi phát và nơi nhận tín hiệu phải được giải quyết. Điều này gây trở ngại lớn khi khoảng cách giữa các đối tác truyền thông tăng lên.",
+      "Với phương pháp truyền bi nối tiếp, từng bit được chuyển đi một cách tuần tự qua một đường truyền duy nhất (*Hình 2.5b*). Tuy tốc độ bit vì thế bị hạn chế, nhưng cách thực hiện lại đơn giản, độ tin cậy của dữ liệu cao. Tất cả các mạng truyền thông công nghiệp đều sử dụng phương pháp truyền này."
+    ],
+    "source": "SRC",
+    "question_type": "Comparative",
+    "difficulty": "easy",
+    "id": "part3_0001"
+  },
+  {
+    "question": "So sánh chế độ truyền đồng bộ và không đồng bộ.",
+    "ground_truth": "Truyền đồng bộ: các đối tác làm việc theo cùng một nhịp (cùng tần số, độ lệch pha cố định), nhịp có thể lấy từ đường dây riêng hoặc tái tạo từ tín hiệu nhờ mã hóa bit thích hợp. Truyền không đồng bộ: không có nhịp chung, dữ liệu chia thành ký tự 7 hoặc 8 bit gửi vào thời điểm không đều, mỗi ký tự cần bit khởi đầu và kết thúc, đồng bộ hóa theo từng ký tự (ví dụ UART).",
+    "contexts": [
+      "Trong chế độ truyền đồng bộ, các đối tác truyền thông làm việc theo cùng một nhịp, tức với cùng tần số và độ lệch pha cố định.",
+      "Với chế độ truyền không đồng bộ, bên gửi và bên nhận không làm việc theo một nhịp chung. Dữ liệu trao đổi thường được chia thành từng nhóm 7 hoặc 8 bit, gọi là ký tự. Các ký tự được chuyển đi vào những thời điểm không đồng đều, vì vậy cần thêm hai bit để đánh dấu khởi đầu và kết thúc cho mỗi ký tự. Việc đồng bộ hóa được thực hiện với từng ký tự."
+    ],
+    "source": "SRC",
+    "question_type": "Comparative",
+    "difficulty": "easy",
+    "id": "part3_0002"
+  },
+  {
+    "question": "Chế độ hai chiều gián đoạn và hai chiều toàn phần khác nhau ở điểm nào và mỗi chế độ hợp với cấu trúc mạng nào?",
+    "ground_truth": "Hai chiều gián đoạn cho phép gửi hoặc nhận nhưng không cùng lúc, luân phiên trên cùng một đường truyền, thích hợp với cấu trúc bus (ví dụ RS-485). Hai chiều toàn phần cho phép gửi và nhận cùng lúc, cần hai đường truyền riêng cho thu và phát, chỉ thích hợp liên kết điểm-điểm, tức cấu trúc mạch vòng và hình sao.",
+    "contexts": [
+      "Chế độ truyền hai chiều gián đoạn cho phép mỗi trạm có thể tham gia gửi hoặc nhận thông tin, nhưng không cùng một lúc.",
+      "Thực chất, chế độ này chỉ khác với chế độ hai chiều gián đoạn ở chỗ phải sử dụng hai đường truyền riêng biệt cho thu và phát, tức là khác ở cấu hình hệ thống truyền thông. Dễ dàng nhận thấy, chế độ truyền hai chiều toàn phần chỉ thích hợp với kiểu liên kết điểm-điểm, hay nói cách khác là phù hợp với cấu trúc mạch vòng và cấu trúc hình sao."
+    ],
+    "source": "SRC",
+    "question_type": "Comparative",
+    "difficulty": "medium",
+    "id": "part3_0003"
+  },
+  {
+    "question": "Truyền tải dải mang khác truyền tải dải rộng như thế nào?",
+    "ground_truth": "Cả hai đều dùng tín hiệu mang, nhưng truyền tải dải mang chỉ áp dụng cho một kênh truyền tin duy nhất (giống dải cơ sở), còn truyền tải dải rộng xếp chồng nhiều tín hiệu mang đã điều biến với tần số khác nhau để truyền đồng thời nhiều nguồn thông tin (dồn kênh phân tần). Dải rộng hầu như không đóng vai trò gì trong truyền thông công nghiệp.",
+    "contexts": [
+      "Khác với truyền tải dải rộng nêu dưới đây, phương thức truyền tải dải mang chỉ áp dụng cho một kênh truyền tin duy nhất, giốn như truyền tải dải cơ sở.",
+      "Tuy nhiên, vì đặc điểm phạm vi mạng, lý do giá thành thực hiện và tính năng thời gian, truyền tải băng rộng cũng như kỹ thuật dồn kênh hầu như không đóng vai trò gì trong các hệ thống truyền thông công nghiệp."
+    ],
+    "source": "SRC",
+    "question_type": "Comparative",
+    "difficulty": "medium",
+    "id": "part3_0004"
+  },
+  {
+    "question": "So sánh ưu nhược điểm của cấu trúc bus và cấu trúc mạch vòng tích cực.",
+    "ground_truth": "Bus: tiết kiệm dây, đơn giản, dễ thực hiện, một trạm hỏng không ảnh hưởng phần còn lại; nhưng cần phương pháp truy nhập bus, gán địa chỉ thủ công, hạn chế số trạm, cần trở đầu cuối, đứt dây làm ngừng cả hệ thống và khó định vị lỗi, khó dùng cáp quang. Mạch vòng: mỗi nút là bộ khuếch đại nên đạt khoảng cách và số trạm rất lớn, tránh xung đột đơn giản hơn, hợp cáp quang, gán địa chỉ tự động, xác định được vị trí sự cố; nhưng muốn hoạt động tiếp khi sự cố cần đường dây dự phòng.",
+    "contexts": [
+      "Bên cạnh việc tiết kiệm dây dẫn thì tính đơn giản, dễ thực hiện là những ưu điểm chính của cấu trúc bus, nhờ vậy mà cấu trúc này phổ biến nhất trong các hệ thống mạng truyền thông công nghiệp.",
+      "Trường hợp đường dẫn bị đứt, hoặc do ngắn mạch trong phần kết nối bus của một trạm bị hỏng đều dẫn đến ngừng hoạt động của cả hệ thống. Việc định vị lỗi ở đây cũng gặp rất nhiều khó khăn.",
+      "Ưu điểm cơ bản của mạng cấu trúc theo kiểu này là mỗi một nút đồng thời có thể là một bộ khuếch đại, do vậy khi thiết kế mạng theo kiểu cấu trúc vòng có thể thực hiện với khoảng cách và số trạm rất lớn.",
+      "Một ưu điểm tiếp theo của cấu trúc mạch vòng là khả năng xác định vị trí xảy ra sự cố, ví dụ đứt dây hay một trạm ngừng làm việc. Tuy nhiên, sự hoạt động bình thường của mạng còn trong trường hợp này chỉ có thể tiếp tục với một đường dây dự phòng như ở FDDI."
+    ],
+    "source": "SRC",
+    "question_type": "Comparative",
+    "difficulty": "medium",
+    "id": "part3_0005"
+  },
+  {
+    "question": "Trạm trung tâm tích cực và thụ động trong cấu trúc hình sao khác nhau ra sao?",
+    "ground_truth": "Trạm thụ động chỉ trung chuyển thông tin (như một bộ chuyển mạch), còn trạm tích cực kiểm soát toàn bộ các hoạt động giao tiếp trong mạng.",
+    "contexts": [
+      "Người ta phân biệt giữa hai loại trạm trung tâm: trạm tích cực và trạm thụ động. Một trạm thụ động chỉ có vai trò trung chuyển thông tin, trong khi một trạm tích cực kiểm soát toàn bộ các hoạt động giao tiếp trong mạng."
+    ],
+    "source": "SRC",
+    "question_type": "Comparative",
+    "difficulty": "easy",
+    "id": "part3_0006"
+  },
+  {
+    "question": "Các phương pháp truy nhập bus tiền định khác các phương pháp ngẫu nhiên ở điểm nào?",
+    "ground_truth": "Phương pháp tiền định (Master/Slave, TDMA, Token Passing) xác định rõ trình tự truy nhập, nên thời gian đáp ứng tối đa và chu kỳ bus có thể tính được, được coi là có tính năng thời gian thực. Phương pháp ngẫu nhiên (CSMA/CD, CSMA/CA) để truy nhập xảy ra theo nhu cầu, khi xung đột thì ít nhất một trạm phải chờ rồi thử lại, thường được coi là không có khả năng thời gian thực.",
+    "contexts": [
+      "Với các phương pháp tiền định, trình tự truy nhập bus được xác định rõ ràng.",
+      "Ngược lại, trong các phương pháp ngẫu nhiên trình tự truy nhập bus không được quy định chặt chẽ trước, mà để xảy ra hoàn toàn theo nhu cầu của các trạm."
+    ],
+    "source": "SRC",
+    "question_type": "Comparative",
+    "difficulty": "medium",
+    "id": "part3_0007"
+  },
+  {
+    "question": "Phương pháp chủ/tớ và TDMA khác nhau như thế nào về vai trò của trạm chủ?",
+    "ground_truth": "Trong chủ/tớ, trạm chủ chủ động phân chia quyền truy nhập, trạm tớ bị động chỉ gửi khi được yêu cầu. Trong TDMA có thể có hoặc không có trạm chủ; nếu có thì nó chỉ kiểm soát việc giữ đúng lát thời gian, và mỗi trạm đều có thể chủ động giao tiếp trực tiếp với trạm khác.",
+    "contexts": [
+      "Trong phương pháp chủ/tớ, một trạm chủ (*master*) có trách nhiệm chủ động phân chia quyền truy nhập bus cho các trạm tớ (*slave*). Các trạm tớ đóng vai trò bị động, chỉ có quyền truy nhập bus và gửi tín hiệu đi khi có yêu cầu.",
+      "Khác với phương pháp chủ/tớ, ở đây có thể có hoặc không có một trạm chủ. Trong trường hợp có một trạm chủ thì vai trò của nó chỉ hạn chế ở mức độ kiểm soát việc tuân thủ đảm bảo giữ đúng lát thời gian của các trạm khác. Mỗi trạm đều có khả năng đảm nhiệm vai trò chủ động trong giao tiếp trực tiếp với các trạm khác."
+    ],
+    "source": "SRC",
+    "question_type": "Comparative",
+    "difficulty": "medium",
+    "id": "part3_0008"
+  },
+  {
+    "question": "Theo sách, Token Ring và Token Bus được phân biệt như thế nào?",
+    "ground_truth": "Nếu trình tự chuyển token đúng với trình tự sắp xếp vật lý trong mạch vòng thì gọi là Token Ring (sách ghi chuẩn IEEE 802.4); nếu trình tự chỉ có tính logic như ở cấu trúc bus (ví dụ theo thứ tự địa chỉ) thì gọi là Token Bus (sách ghi chuẩn IEEE 802.5). Cả hai đều hình thành một mạch vòng logic.",
+    "contexts": [
+      "Nếu trình tự này đúng với trình tự sắp xếp vật lý trong một mạch vòng (tích cực hoặc không tích cực), ta dùng khái niệm *Token Ring* (chuẩn IEEE 802.4). Còn nếu trình tự được qui định chỉ có tính chất logic như ở cấu trúc bus (ví dụ theo thứ tự địa chỉ), ta nói tới *Token Bus* (chuẩn IEEE 802.5). Trong mỗi trường hợp đều hình thành một mạch vòng logic."
+    ],
+    "source": "SRC",
+    "question_type": "Comparative",
+    "difficulty": "easy",
+    "id": "part3_0009"
+  },
+  {
+    "question": "So sánh điều kiện ràng buộc của CSMA/CD và CSMA/CA.",
+    "ground_truth": "CSMA/CD yêu cầu thời gian gửi một bức điện lớn hơn hai lần thời gian lan truyền tín hiệu (lv < 100.000.000n), nên liên quan tới chiều dài tối thiểu của bức điện. CSMA/CA yêu cầu thời gian bit lớn hơn hai lần thời gian lan truyền (lv < 100.000.000), ngặt nghèo hơn nhưng không liên quan tới chiều dài tối thiểu bức điện; ví dụ 1 Mbit/s thì dây dẫn phải ngắn hơn 100 m.",
+    "contexts": [
+      "Như vậy điều kiện thực hiện phương pháp CSMA/CD là thời gian gửi một bức điện phải lớn hơn hai lần thời gian lan truyền tín hiệu, tức:",
+      "Ví dụ, với tốc độ truyền là 1Mbit/s thì chiều dài dây dẫn phải nhỏ hơn 100m. Rõ ràng, điều kiện ràng buộc ở đây tuy ngặt nghèo hơn so với ở phương pháp CSMA/CD, nhưng không liên quan tới chiều dài tối thiểu của một bức điện."
+    ],
+    "source": "SRC",
+    "question_type": "Comparative",
+    "difficulty": "hard",
+    "id": "part3_0010"
+  },
+  {
+    "question": "Khi xảy ra xung đột, CSMA/CD và CSMA/CA xử lý khác nhau như thế nào?",
+    "ground_truth": "Với CSMA/CD, mọi trạm liên quan đều phải hủy bức điện, chờ thời gian ngẫu nhiên rồi gửi lại. Với CSMA/CA, nhờ mã hóa bit thích hợp một tín hiệu lấn át tín hiệu kia: trạm thua phát hiện xung đột và ngừng phát, trạm có mức tín hiệu lấn át tiếp tục phát như không có chuyện gì; do đó một trong hai bức điện vẫn được gửi đi.",
+    "contexts": [
+      "Trong trường hợp xảy ra xung đột, mỗi trạm đều phải huỷ bỏ bức điện của mình, chờ một thời gian ngẫu nhiên và thử gửi lại.",
+      "Khi hai bức điện khác nhau ở một bit nào đó, trạm thứ hai sẽ phát hiện ra xung đột và ngừng phát, còn trạm thứ nhất có mức tín hiệu lấn át nên coi như không có chuyện gì xảy ra và tiếp tục phát."
+    ],
+    "source": "SRC",
+    "question_type": "Comparative",
+    "difficulty": "medium",
+    "id": "part3_0011"
+  },
+  {
+    "question": "So sánh khả năng phát hiện lỗi của bit chẵn lẻ một chiều và bit chẵn lẻ hai chiều.",
+    "ground_truth": "Bit chẵn lẻ một chiều chỉ phát hiện chắc chắn 1 bit lỗi (2 bit lỗi không phát hiện được), khoảng cách Hamming luôn là 2, khả năng phát hiện lỗi thấp. Bit chẵn lẻ hai chiều (bảo toàn khối) tính parity theo cả hàng và cột của khối (thường 7x7), nên mạnh hơn.",
+    "contexts": [
+      "Nói một cách khác, số bit lỗi chắc chắn phát hiện được ở đây là chỉ 1. Vì vậy, khoảng cách Hamming của phương pháp bit chẵn lẻ một chiều luôn là 2.",
+      "Dãy bit mang thông tin nguồn được sắp xếp lại thành từng khối vuông (trong tưởng tượng), coi như có hai chiều. Trong thực tế người ta hay chọn 7 hàng và 7 cột. Việc tính bit  chẵn lẻ được thực hiện theo cả hai chiều hàng và cột."
+    ],
+    "source": "SRC",
+    "question_type": "Comparative",
+    "difficulty": "medium",
+    "id": "part3_0012"
+  },
+  {
+    "question": "Mã NRZ và mã RZ khác nhau như thế nào?",
+    "ground_truth": "Cả hai đều điều chế biên độ xung với hai mức tín hiệu. Ở NRZ mức tín hiệu giữ nguyên suốt chu kỳ bit, tần số tín hiệu thường thấp hơn nhiều tần số nhịp. Ở RZ mức cao chỉ tồn tại nửa đầu chu kỳ bit rồi về 0, tần số cao nhất bằng tần số nhịp bus. Cả hai đều không mang thông tin đồng bộ và không đồng tải nguồn được.",
+    "contexts": [
+      "Một trong những ưu điểm của phương pháp NRZ là tín hiệu có tần số thường thấp hơn nhiều so với tần số nhịp bus.",
+      "Tuy nhiên, như cái tên của nó hàm ý, mức tín hiệu cao chỉ tồn tại trong nửa đầu của chu kỳ bit T, sau đó quay trở lại 0. Tần số cao nhất của tín hiệu chính bằng tần số nhịp bus. Giống như NRZ, tín hiệu mã RZ không mang thông tin đồng bộ hóa, không có khả năng đồng tải nguồn."
+    ],
+    "source": "SRC",
+    "question_type": "Comparative",
+    "difficulty": "easy",
+    "id": "part3_0013"
+  },
+  {
+    "question": "So sánh mã Manchester và mã AFP.",
+    "ground_truth": "Manchester (điều chế pha xung) có tần số tương đương tần số nhịp, mang thông tin đồng bộ, triệt tiêu dòng một chiều, bền vững với nhiễu nhưng nhiễu xạ tương đối lớn do tần số cao. AFP (điều chế vị trí xung) có tần số thấp, không mang thông tin đồng bộ, không có dòng một chiều, dùng xung hình sin giảm nhiễu xạ đáng kể và cũng bền vững với nhiễu.",
+    "contexts": [
+      "Như thấy rõ trên *Hình 2.28*, đặc điểm của tín hiệu là có tần số tương đương với tần số nhịp bus, các xung của nó có thể sử dụng trong việc đồng bộ hóa giữa bên gửi và bên nhận.",
+      "Nhưng ngược lại, nhiễu xạ của tín hiệu cũng tương đối lớn bởi tần số cao.",
+      "Đặc điểm tín hiệu là tần số thấp, không mang thông tin đồng bộ hóa và không tồn tại dòng một chiều. Sử dụng các xung có hình sin ở đây sẽ giảm nhiễu xạ một cách đáng kể. Hơn thế nữa, cũng như mã Manchester, mã AFP rất bền vững đối với tác động của nhiễu từ bên ngoài."
+    ],
+    "source": "SRC",
+    "question_type": "Comparative",
+    "difficulty": "medium",
+    "id": "part3_0014"
+  },
+  {
+    "question": "Phương pháp mã hóa nào trong số NRZ và FSK cho phép đồng tải nguồn, và vì sao?",
+    "ground_truth": "FSK cho phép đồng tải nguồn vì tín hiệu hình sin có tính điều hòa nên dòng một chiều bị triệt tiêu; NRZ không triệt tiêu được dòng một chiều (kể cả khi dùng tín hiệu lưỡng cực) nên không đồng tải nguồn được.",
+    "contexts": [
+      "Tín hiệu không được triệt tiêu dòng một chiều, ngay cả khi sử dụng tín hiệu lưỡng cực, nên không có khả năng đồng tải nguồn.",
+      "Nhờ tính chất điều hòa của tín hiệu mà dòng một chiều được triệt tiêu, nên có thể sử dụng chính đường truyền để đồng tải nguồn nuôi các thiết bị kết nối mạng."
+    ],
+    "source": "SRC",
+    "question_type": "Comparative",
+    "difficulty": "medium",
+    "id": "part3_0015"
+  },
+  {
+    "question": "RS-422 khác RS-232 ở những điểm cơ bản nào?",
+    "ground_truth": "RS-232 dùng tín hiệu không đối xứng so với đất, còn RS-422 dùng điện áp chênh lệch đối xứng giữa hai dây A và B, nhờ đó giảm nhiễu và cho phép truyền tới 1200 m không cần bộ lặp. RS-422 thường dùng ghép điểm-điểm để thay RS-232 cho khoảng cách lớn và tốc độ cao hơn.",
+    "contexts": [
+      "Khác với RS-232, RS-422 sử dụng tín hiệu điện áp chênh lệch đối xứng giữa hai dây dẫn A và B, nhờ vậy giảm được nhiễu và cho phép tăng chiều dài dây dẫn một cách đáng kể. RS-422 thích hợp cho phạm vi truyền dẫn tới 1200 mét mà không cần bộ lặp.",
+      "Tuy vậy, trong thực tế RS-422 thường chỉ được dùng để ghép nối điểm-điểm với mục đích thay thế RS-232 cho khoảng cách truyền thông lớn và tốc độ cao hơn."
+    ],
+    "source": "SRC",
+    "question_type": "Comparative",
+    "difficulty": "medium",
+    "id": "part3_0016"
+  },
+  {
+    "question": "Khả năng ghép nhiều trạm của RS-422 và RS-485 khác nhau như thế nào?",
+    "ground_truth": "RS-422 chỉ cho phép một trạm phát và 10 trạm nhận trong mạng đơn giản; RS-485 cho phép nối 32 tải đơn vị, tức khoảng 32 trạm có thể tham gia giao tiếp (có thể tăng lên 64 hoặc 128 nếu giảm tải mỗi trạm).",
+    "contexts": [
+      "RS-422 có khả năng ghép nối điểm-điểm, hoặc điểm-nhiều điểm trong một mạng đơn giản - cụ thể là duy nhất một trạm được phát và 10 trạm có thể nhận tín hiệu.",
+      "RS-485 cho phép nối mạng 32 tải đơn vị (*unit load*, UL), ứng với 32 bộ thu phát hoặc nhiều hơn, tùy theo cách chọn tải cho mỗi thiết bị thành viên."
+    ],
+    "source": "SRC",
+    "question_type": "Comparative",
+    "difficulty": "medium",
+    "id": "part3_0017"
+  },
+  {
+    "question": "Cáp STP và UTP khác nhau như thế nào về cấu tạo và tính năng?",
+    "ground_truth": "STP có thêm lớp che chắn riêng cho từng đôi dây ngoài vỏ bọc chung; STP chống nhiễu tốt hơn nhiều, tỏa ít nhiễu, cho phép tốc độ 1..10 Mbit/s nhưng đắt hơn. UTP dùng ở khoảng cách ngắn hoặc ít nhiễu, trong mạng công nghiệp thường hạn chế ở 167 kbit/s và 200 m không bộ lặp. Cả hai thường có điện trở đặc tính 120 Ω.",
+    "contexts": [
+      "Sự khác nhau giữa STP và UTP ở chỗ, ngoài vỏ bọc chung bên ngoài của cả cáp thì STP còn có thêm một lớp che chắn riêng cho từng đôi dây, như thấy trên *Hình 3.3*.",
+      "Điện trở đặc tính của STP và UTP thường là 120Ω. Đặc điểm của STP là khả năng chống tác động nhiễu từ bên ngoài cao hơn nhiều so với UTP, trong khi bản thân STP cũng tỏa ít nhiễu hơn ra môi trường xung quanh.",
+      "Do dải tần bị hạn chế và nhạy cảm với nhiễu, tốc độ truyền sử dụng UTP trong các hệ thống mạng truyền thông công nghiệp thường bị hạn chế ở mức 167 kbit/s, cũng như chiều dài đường truyền tối đa không dùng bộ lặp là 200m."
+    ],
+    "source": "SRC",
+    "question_type": "Comparative",
+    "difficulty": "medium",
+    "id": "part3_0018"
+  },
+  {
+    "question": "So sánh cáp đồng trục dải cơ sở và cáp đồng trục dải rộng.",
+    "ground_truth": "Cáp dải cơ sở có trở đặc tính 50 Ω, dùng rộng rãi trong truyền dữ liệu; cáp dải rộng có trở đặc tính 75 Ω, thường dùng truyền tín hiệu tương tự.",
+    "contexts": [
+      "Người ta phân biệt hai loại cấp đồng trục là cáp dải cơ sở (*baseband coax*) và cáp dải rộng (*broadband coax*). Loại thứ nhất có trở đặc tính là 50Ω, được sử dụng rộng rãi trong truyền dữ liệu, trong khi loại thứ hai có trở đặc tính 75Ω, thường được sử dụng là môi trường truyền tín hiệu tương tự."
+    ],
+    "source": "SRC",
+    "question_type": "Comparative",
+    "difficulty": "easy",
+    "id": "part3_0019"
+  },
+  {
+    "question": "Cáp đồng trục có ưu và nhược điểm gì so với đôi dây xoắn?",
+    "ground_truth": "Cáp đồng trục giữ trường điện từ bên trong nên xuyên âm không đáng kể, dải tần lớn hơn, tốc độ tới 1-2 Gbit/s, truyền vài nghìn mét ở tốc độ thấp; nhưng giá cao hơn và lắp đặt phức tạp, nên trong công nghiệp chủ yếu dùng ở cấp trên (ControlNet, Ethernet). Đôi dây xoắn rẻ, dễ lắp, dùng chủ yếu ở cấp trường.",
+    "contexts": [
+      "Chính vì vậy hiện tượng xuyên âm không đáng kể so với ở cáp đôi dây xoắn.",
+      "Tuy nhiên, bên cạnh giá thành cao hơn đôi dây xoắn thì việc lắp đặt, đấu dây phức tạp cũng là một nhược điểm của chúng. Vì vậy trong truyền thông công nghiệp, cáp đồng trục chủ yếu được dùng ở các cấp trên (bus hệ thống, bus xí nghiệp) như ControlNet và Ethernet.",
+      "Tuy tốc độ truyền của các loại cáp đôi dây xoắn không cao lắm, nhưng ưu điểm của nó là giá thành hợp lý và dễ lắp đặt, nối dây. Vì vậy ứng dụng chủ yếu của chúng là ở cấp trường, có thể sử dụng trong hầu hết các hệ thống bus trường."
+    ],
+    "source": "SRC",
+    "question_type": "Comparative",
+    "difficulty": "medium",
+    "id": "part3_0020"
+  },
+  {
+    "question": "Sợi quang đa chế độ (MMF) và đơn chế độ (SMF) khác nhau ra sao?",
+    "ground_truth": "MMF truyền tia có tần số không thuần nhất, bộ phát dùng LED, hiện tượng tán xạ hạn chế tốc độ và chiều dài (phạm vi Gbit/s·km). SMF truyền tia laser tần số thuần nhất, dùng điốt laze, tốc độ tới hàng trăm Gbit/s ở 1 km.",
+    "contexts": [
+      "*Sợi đa chế độ* (*Multimode Fiber*, MMF): Sợi quang nhiều kiểu sóng, tín hiệu truyền đi là các tia laser có tần số không thuần nhất. Các LED được sử dụng trong các bộ phát. Hiện tượng tán xạ gây khó khăn trong việc nâng cao tốc độ truyền và chiều dài cáp dẫn. Khả năng truyền hạn chế trong phạm vi Gbit/s * km.",
+      "*Sợi đơn chế độ* (*Single-Mode Fiber*, SMF): Sợi quang một kiểu sóng, tín hiệu truyền đi là các tia laser có tần số thuần nhất. Các điôt laze được sử dụng trong các bộ phát. Tốc độ truyền có thể đạt tới hàng trăm Gbit/s ở khoảng cách 1km."
+    ],
+    "source": "SRC",
+    "question_type": "Comparative",
+    "difficulty": "medium",
+    "id": "part3_0021"
+  },
+  {
+    "question": "Bộ lặp và bộ khuếch đại tín hiệu khác nhau như thế nào?",
+    "ground_truth": "Bộ khuếch đại chỉ khuếch đại tín hiệu suy giảm, còn bộ lặp ngoài khuếch đại còn chỉnh dạng và tái tạo tín hiệu khi bị nhiễu; bộ lặp tuy không có địa chỉ riêng nhưng vẫn được coi là một trạm trong mạng.",
+    "contexts": [
+      "Khác với một bộ khuếch đại tín hiệu, một bộ lặp không chỉ làm nhiệm vụ khuếch đại các tín hiệu bị suy giảm, mà còn chỉnh dạng và tái tạo tín hiệu trong trường hợp tín hiệu bị nhiễu."
+    ],
+    "source": "SRC",
+    "question_type": "Comparative",
+    "difficulty": "easy",
+    "id": "part3_0022"
+  },
+  {
+    "question": "So sánh cầu nối (bridge) và router về lớp hoạt động và yêu cầu đối với các mạng được liên kết.",
+    "ground_truth": "Cầu nối liên kết các mạng con khi phần trên lớp 2 (LLC) dùng cùng giao thức; môi trường truyền và phương pháp truy nhập có thể khác (ví dụ Token Ring và Ethernet). Router liên kết hai mạng ở lớp 3, có chức năng tìm đường tối ưu; các mạng có thể khác ở lớp 1 và 2 nhưng phải giống ở lớp 3, mỗi mạng có không gian địa chỉ riêng.",
+    "contexts": [
+      "Cầu nối (*bridge*) phục vụ cho việc liên kết các mạng con với nhau, chỉ khi phần phía trên của lớp 2 của chúng (được gọi là lớp điều khiển kết nối logic, *Logical Link Control*-LLC) làm việc với cùng một giao thức.",
+      "Router có nhiệm vụ liên kết hai mạng với nhau trên cơ sở lớp 3 theo mô hình OSI. Router cũng có chức năng xác định đường đi tối ưu cho một gói dữ liệu cho hai đối tác thuộc các mạng khác nhau (*routing*). Các mạng được liên kết có thể khác nhau ở hai lớp 1 và 2, nhưng bắt buộc phải giống nhau ở lớp 3."
+    ],
+    "source": "SRC",
+    "question_type": "Comparative",
+    "difficulty": "medium",
+    "id": "part3_0023"
+  },
+  {
+    "question": "Bộ chia (hub) và bộ chuyển mạch (switch) khác nhau như thế nào?",
+    "ground_truth": "Hub trung chuyển thụ động, chuyển thông tin từ một cổng tới tất cả các cổng còn lại, nên vật lý hình sao nhưng logic là bus. Switch đóng vai trò chủ động, chỉ chuyển bức điện tới cổng của trạm đích, giúp hạn chế xung đột, nhất là với phương pháp truy nhập ngẫu nhiên; switch đắt hơn nhiều nhưng nâng hiệu suất đáng kể.",
+    "contexts": [
+      "Giống như một ổ chia điện, bộ chia chỉ có chức năng đơn thuần là phân chia và chuyển tiếp thông tin từ một cổng sang tất cả các cổng còn lại.",
+      "Khác với một bộ chia, một bộ chuyển mạch đóng vai trò chủ động, kiểm soát toàn bộ các hoạt động giao tiếp trong mạng. Thông tin từ một trạm gửi tới một trạm khác không được chuyển tới các cổng khác ngoài cổng tương ứng với trạm đích.",
+      "Một bộ chuyển mạch có chi phí cao hơn nhiều so với một bộ chia, nhưng nâng cao hiệu suất của hệ thống một cách đáng kể nhờ chức năng phân vùng xung đột."
+    ],
+    "source": "SRC",
+    "question_type": "Comparative",
+    "difficulty": "easy",
+    "id": "part3_0024"
+  },
+  {
+    "question": "So sánh bus trường và bus hệ thống về thời gian phản ứng và tốc độ truyền.",
+    "ground_truth": "Bus trường: thời gian phản ứng tiêu biểu 0,1 tới vài ms, mỗi bức điện chỉ vài byte, tốc độ chỉ cần ở mức Mbit/s hoặc thấp hơn. Bus hệ thống: thời gian phản ứng tiêu biểu vài trăm ms, lưu lượng lớn hơn nhiều, tốc độ tiêu biểu từ vài trăm kbit/s đến vài Mbit/s.",
+    "contexts": [
+      "Thời gian phản ứng tiêu biểu nằm trong phạm vi từ 0,1 tới vài miligiây. Trong khi đó, yêu cầu về lượng thông tin trong một bức điện thường chỉ hạn chế trong khoảng một vài byte, vì vậy tốc độ truyền thông thường chỉ cần ở phạm vi Mbit/s hoặc thấp hơn.",
+      "Thời gian phản ứng tiêu biểu nằm trong khoảng một vài trăm miligiây, trong khi lưu lượng thông tin cần trao đổi lớn hơn nhiều so với bus trường. Tốc độ truyền thông tiêu biểu của bus hệ thống nằm trong phạm vi từ vài trăm kbit/s đến vài Mbit/s."
+    ],
+    "source": "SRC",
+    "question_type": "Comparative",
+    "difficulty": "medium",
+    "id": "part3_0025"
+  },
+  {
+    "question": "Mạng xí nghiệp khác các hệ thống bus cấp dưới ở yêu cầu nào?",
+    "ground_truth": "Mạng xí nghiệp không yêu cầu nghiêm ngặt về thời gian thực; dữ liệu trao đổi thường không định kỳ nhưng có khi lớn tới hàng Mbyte. Ethernet và Token-Ring với TCP/IP, IPX/SPX được dùng phổ biến.",
+    "contexts": [
+      "Khác với các hệ thống bus cấp dưới, mạng xí nghiệp không yêu cầu nghiêm ngặt về tính năng thời gian thực. Việc trao đổi dữ liệu thường diễn ra không định kỳ, nhưng có khi với số lượng lớn tới hàng Mbyte. Hai loại mạng được dùng phổ biến cho mục đích này là Ethernet và Token-Ring, trên cơ sở các giao thức chuẩn như TCP/IP và IPX/SPX."
+    ],
+    "source": "SRC",
+    "question_type": "Comparative",
+    "difficulty": "easy",
+    "id": "part3_0026"
+  },
+  {
+    "question": "So sánh giao thức TCP và UDP ở lớp vận chuyển.",
+    "ground_truth": "TCP hỗ trợ trao đổi dữ liệu trên cơ sở dịch vụ có nối, đảm bảo vận chuyển tin cậy. UDP cung cấp dịch vụ không có nối, không đảm bảo tuyệt đối đến đích hay trình tự gói, nhưng đơn giản, hiệu suất, xử lý giao thức tối thiểu, thường làm cơ sở cho giao thức riêng (ví dụ SNMP).",
+    "contexts": [
+      "TCP hỗ trợ việc trao đổi dữ liệu trên cơ sở dịch vụ có nối.",
+      "Khác với TCP, UDP cung cấp dịch vụ không có nối cho việc gửi dữ liệu mà không đảm bảo tuyệt đối đến đích, không đảm bảo trình tự đến đích của các gói dữ liệu. Tuy nhiên, UDP lại đơn giản và hiệu suất, chỉ đòi hỏi một cơ chế xử lý giao thức tối thiểu, vì vậy thường được dùng làm cơ sở thực hiện các giao thức cao cấp theo yêu cầu riêng của người sử dụng; một ví dụ tiêu biểu là giao thức SNMP."
+    ],
+    "source": "SRC",
+    "question_type": "Comparative",
+    "difficulty": "easy",
+    "id": "part3_0027"
+  },
+  {
+    "question": "Ba giao thức PROFIBUS-FMS, PROFIBUS-DP và PROFIBUS-PA khác nhau như thế nào về phạm vi sử dụng?",
+    "ground_truth": "FMS là giao thức nguyên bản, dùng chủ yếu giao tiếp giữa máy tính điều khiển và điều khiển giám sát. DP (1993) đơn giản và nhanh hơn nhiều, tối ưu cho kết nối vào/ra phân tán và thiết bị trường với máy tính điều khiển. PA ghép nối trực tiếp thiết bị trường trong môi trường dễ cháy nổ, nhất là công nghiệp chế biến, thực chất là mở rộng của DP xuống cấp trường.",
+    "contexts": [
+      "FMS là giao thức nguyên bản của PROFIBUS, được dùng chủ yếu cho việc giao tiếp giữa các máy tính điều khiển và điều khiển giám sát. Bước tiếp theo là sự ra đời của DP vào năm 1993 - một giao thức đơn giản và nhanh hơn nhiều so với FMS. PROFIBUS-DP được xây dựng tối ưu cho việc kết nối các thiết bị vào/ra phân tán và các thiết bị trường với các máy tính điều khiển.",
+      "PROFIBUS-PA là kiểu đặc biệt được sử dụng ghép nối trực tiếp các thiết bị trường trong các lĩnh vực tự động hóa các quá trình có môi trường dễ cháy nổ, đặc biệt trong công nghiệp chế biến. Thực chất, PROFIBUS-PA chính là sự mở rộng của PROFIBUS-DP xuống cấp trường cho lĩnh vực công nghiệp chế biến."
+    ],
+    "source": "SRC",
+    "question_type": "Comparative",
+    "difficulty": "medium",
+    "id": "part3_0028"
+  },
+  {
+    "question": "Chế độ truyền ASCII và RTU trong Modbus khác nhau như thế nào?",
+    "ground_truth": "ASCII gửi mỗi byte thành hai ký tự ASCII 7 bit (mỗi ký tự một chữ số hex), cho phép khoảng trống tối đa một giây giữa hai ký tự mà không lỗi. RTU gửi mỗi byte thành một ký tự 8 bit, hiệu suất cao hơn nhưng mỗi thông báo phải truyền thành một dòng liên tục. (ASCII dùng LRC, RTU dùng CRC.)",
+    "contexts": [
+      "Khi các thiết bị trong một mạng Modbus chuẩn giao tiếp với chế độ ASCII (*American Standard Code for Information Interchange*), mỗi byte trong thông báo được gửi thành hai ký tự ASCII 7 bit, trong đó mỗi ký tự biểu diễn một chữ số hex. Ưu điểm của chế độ truyền này là nó cho phép một khoảng thời gian trống tối đa một giây giữa hai ký tự mà không gây ra lỗi.",
+      "Khi các thiết bị trong một mạng Modbus chuẩn được đặt chế độ RTU (*Remote Terminal Unit*), mỗi byte trong thông báo được gửi thành một ký tự 8 bit. Ưu điểm chính của chế độ truyền này so với chế độ ASCII là hiệu suất cao hơn. Tuy nhiên, mỗi thông báo phải được truyền thành một dòng liên tục."
+    ],
+    "source": "SRC",
+    "question_type": "Comparative",
+    "difficulty": "medium",
+    "id": "part3_0029"
+  },
+  {
+    "question": "Cách định địa chỉ của CAN khác với hầu hết các hệ bus trường khác như thế nào?",
+    "ground_truth": "CAN dùng phương pháp định địa chỉ và giao tiếp hướng đối tượng: mỗi thông tin là một đối tượng gán mã căn cước, không gửi tới địa chỉ cụ thể mà mọi trạm có thể nhận theo nhu cầu; trong khi hầu hết các hệ bus trường khác giao tiếp dựa vào địa chỉ các trạm.",
+    "contexts": [
+      "Đặc trưng của CAN là phương pháp định địa chỉ và giao tiếp hướng đối tượng, trong khi hầu hết các hệ thống bus trường khác đều giao tiếp dựa vào địa chỉ các trạm. Mỗi thông tin trao đổi trong mạng được coi như một đối tượng, được gán một mã số căn cước."
+    ],
+    "source": "SRC",
+    "question_type": "Comparative",
+    "difficulty": "medium",
+    "id": "part3_0030"
+  }
+]
