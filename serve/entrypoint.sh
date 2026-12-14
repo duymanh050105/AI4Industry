@@ -52,7 +52,7 @@ start_vllm_server() {
     local quant="fp8_per_tensor"
     local dtype="auto"
     local max_len="16384"
-    local gpu_util="0.62"
+    local gpu_util="0.85"
     local extra_args=()
 
     if [[ "$CC_MAJOR" -lt 8 ]]; then
@@ -73,7 +73,7 @@ start_vllm_server() {
         --gpu-memory-utilization "$gpu_util"
         --language-model-only
         --reasoning-parser qwen3
-        --max-num-seqs 8
+        --max-num-seqs 48
         --generation-config vllm
         --structured-outputs-config '{"backend": "xgrammar", "disable_any_whitespace": true}'
     )

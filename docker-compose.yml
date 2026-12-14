@@ -1,6 +1,6 @@
-services:
+﻿services:
   ai4i-agent:
-    image: DOCKERHUB_USERNAME/ai4i-agent:v1
+    image: ndm123/ai4i:v1
     container_name: ai4i-agent
     ports:
       - "8080:8080"
