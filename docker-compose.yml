@@ -1,6 +1,6 @@
 ﻿services:
   ai4i-agent:
-    image: ndm123/ai4i:v1
+    image: ndm123/ai4i:v2
     container_name: ai4i-vuamienbac
     ports:
       - "9008:8080"

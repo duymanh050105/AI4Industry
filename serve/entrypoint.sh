@@ -52,7 +52,7 @@ start_vllm_server() {
     local quant="fp8_per_tensor"
     local dtype="auto"
     local max_len="16384"
-    local gpu_util="${GPU_UTIL:-0.85}"
+    local gpu_util="${GPU_UTIL:-0.3}"
     local kv_gb="${KV_CACHE_GB:-}"
     local extra_args=()
 
