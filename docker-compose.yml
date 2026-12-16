@@ -1,9 +1,9 @@
-services:
+﻿services:
   ai4i-agent:
-    image: DOCKERHUB_USERNAME/ai4i-agent:v1
-    container_name: ai4i-agent
+    image: ndm123/ai4i:v1
+    container_name: ai4i-vuamienbac
     ports:
-      - "8080:8080"
+      - "9008:8080"
     shm_size: "8gb"
     environment:
       - APP_MODE=ui
