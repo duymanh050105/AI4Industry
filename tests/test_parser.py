@@ -302,7 +302,9 @@ def test_retrieval_stem_keeps_whole_stem_when_rest_too_short():
 
 def test_retrieval_stem_no_change_on_regular_sets():
     import glob, json
-    for f in glob.glob("eval/dev_*.jsonl") + ["eval/btc_sample.jsonl", "tests/generated_mcq.jsonl"]:
+    import os
+    files = glob.glob("eval/dev_*.jsonl") + ["eval/btc_sample.jsonl", "tests/generated_mcq.jsonl"]
+    for f in (x for x in files if os.path.exists(x)):  # btc_sample đã bị xóa khỏi repo
         for line in open(f, encoding="utf-8"):
             if line.strip():
                 q = json.loads(line)["question"]
