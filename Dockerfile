@@ -24,7 +24,7 @@ COPY scripts/ /app/scripts/
 COPY serve/ /app/serve/
 COPY run.py ui_app.py /app/
 
-RUN chmod +x /app/serve/*.sh
+RUN sed -i 's/\r$//' /app/serve/*.sh && chmod +x /app/serve/*.sh
 
 EXPOSE 8080
 

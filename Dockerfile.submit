@@ -45,7 +45,7 @@ COPY ai4i_agent/scripts/ /app/scripts/
 COPY ai4i_agent/serve/ /app/serve/
 COPY ai4i_agent/run.py ai4i_agent/ui_app.py /app/
 
-RUN chmod +x /app/serve/*.sh
+RUN sed -i 's/\r$//' /app/serve/*.sh && chmod +x /app/serve/*.sh
 
 EXPOSE 8080
 
